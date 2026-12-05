@@ -14,7 +14,7 @@ USER_AGENT = "PPWPageRankBot/1.0"
 def ekstraksi_url(url, session):
     """Ambil tautan dari halaman HTML; None jika halaman gagal diakses."""
     try:
-        response = session.get(url, timeout=10, allow_redirects=False)
+        response = session.get(url, timeout=10, allow_redirects=True)
         response.raise_for_status()
         if "text/html" not in response.headers.get("Content-Type", "").lower():
             return None

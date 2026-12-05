@@ -127,7 +127,7 @@ if "visited" in st.session_state and "edges" in st.session_state:
             st.subheader("Top 10 Halaman Berdasarkan PageRank")
             top_10 = df_pagerank.head(10).copy()
             top_10["Label"] = top_10["URL"].apply(
-                lambda url: urlparse(url).path.strip("/") or "Homepage"
+                lambda url: urlparse(url).netloc + urlparse(url).path
             )
             fig, ax = plt.subplots(figsize=(12, 6))
             ax.barh(top_10["Label"], top_10["PageRank"], color="skyblue")
