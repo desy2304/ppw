@@ -1,0 +1,16 @@
+{
+  "tahun_mulai": 2021,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY(((\"named entity recognition\" OR \"NER\" OR \"unified NER\") AND (\"W2NER\" OR \"word-word relation\" OR \"word pair classification\")) OR ((\"named entity recognition\" OR \"NER\") AND (\"nested NER\" OR \"discontinuous NER\") AND (\"deep learning\" OR \"neural network\" OR \"BERT\" OR \"Transformer\"))) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(((\"named entity recognition\" OR \"NER\" OR \"unified NER\") AND (\"W2NER\" OR \"word-word relation\" OR \"word pair classification\")) OR ((\"named entity recognition\" OR \"NER\") AND (\"nested NER\" OR \"discontinuous NER\") AND (\"deep learning\" OR \"neural network\" OR \"BERT\" OR \"Transformer\")))",
+  "sciencedirect": [
+    {
+      "title": "\"named entity recognition\" OR \"NER\" OR \"unified NER\"",
+      "qs": "\"W2NER\" OR \"word-word relation\" OR \"word pair classification\""
+    },
+    {
+      "title": "\"named entity recognition\" OR \"NER\"",
+      "qs": "(\"nested NER\" OR \"discontinuous NER\") AND (\"deep learning\" OR \"BERT\" OR \"Transformer\")"
+    }
+  ]
+}
