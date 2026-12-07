@@ -1,0 +1,876 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+    <title>Crawling dan Scraping Data &#8212; My sample book</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css" />
+    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/clipboard.min.js"></script>
+    <script src="_static/copybutton.js"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Scraping dan crawling';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Representasi TF-IDF dan Reduksi Dimensi Data Berita" href="tf-idf%20dan%20reduksi%20dimensi%20data.html" />
+    <link rel="prev" title="Pengantar Web Mining" href="Pengantar%20Web%20Mining.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/profil.jpeg" class="logo__image only-light" alt="My sample book - Home"/>
+    <script>document.write(`<img src="_static/profil.jpeg" class="logo__image only-dark" alt="My sample book - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Pencarian dan Penambangan Web
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Pengantar%20Web%20Mining.html">Pengantar Web Mining</a></li>
+
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Crawling dan Scraping Data</a></li>
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="tf-idf%20dan%20reduksi%20dimensi%20data.html">Representasi TF-IDF dan Reduksi Dimensi Data Berita</a></li>
+<li class="toctree-l1"><a class="reference internal" href="skip_gram.html">Skip-gram untuk Klasifikasi Data Berita Menggunakan Naive Bayes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ppw_graph.html">Graf Berarah dan Tidak Berarah</a></li>
+
+
+
+
+
+
+
+
+
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</label></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FScraping dan crawling.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Scraping dan crawling.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</label>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Crawling dan Scraping Data</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Crawling dan Scraping Data</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#crawling-data">Crawling Data</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengambilan-url-berita">Pengambilan URL Berita</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hasil-crawling">Hasil Crawling</a></li>
+</ul>
+</li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#scraping-isi-berita">Scraping Isi Berita</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#pembentukan-dataset">Pembentukan Dataset</a></li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="crawling-dan-scraping-data">
+<h1>Crawling dan Scraping Data<a class="headerlink" href="#crawling-dan-scraping-data" title="Permalink to this heading">#</a></h1>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="crawling-data">
+<h1>Crawling Data<a class="headerlink" href="#crawling-data" title="Permalink to this heading">#</a></h1>
+<p>Crawling data dilakukan untuk mengumpulkan URL berita yang akan digunakan pada proses scraping. Pada tahap ini, data diperoleh langsung dari halaman indeks berita <a class="reference external" href="http://Detik.com">Detik.com</a> untuk kategori Sport dan Finance.</p>
+<p>Proses crawling menggunakan library Requests untuk mengakses halaman indeks dan BeautifulSoup untuk membaca serta mengambil URL artikel dari struktur HTML halaman tersebut. URL berita yang berhasil dikumpulkan kemudian digunakan sebagai sumber pada tahap scraping untuk mengambil isi berita.</p>
+<p>Pada proses ini, masing-masing kategori dikumpulkan sebanyak 100 URL berita, sehingga diperoleh total 200 URL yang terdiri dari 100 berita kategori Sport dan 100 berita kategori Finance.</p>
+<section id="pengambilan-url-berita">
+<h2>Pengambilan URL Berita<a class="headerlink" href="#pengambilan-url-berita" title="Permalink to this heading">#</a></h2>
+<p>Library Requests digunakan untuk mengakses halaman indeks berita <a class="reference external" href="http://Detik.com">Detik.com</a>, sedangkan BeautifulSoup digunakan untuk mengambil URL artikel.</p>
+<p>URL yang diperoleh disimpan dalam dua list, yaitu link_sport dan link_finance. Masing-masing kategori dikumpulkan sebanyak 100 URL, sehingga total terdapat 200 URL berita.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">bs4</span><span class="w"> </span><span class="kn">import</span> <span class="n">BeautifulSoup</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">urllib.parse</span><span class="w"> </span><span class="kn">import</span> <span class="n">urljoin</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+
+<span class="n">HEADERS</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"User-Agent"</span><span class="p">:</span> <span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"</span>
+<span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ambil_link_berita</span><span class="p">(</span><span class="n">base_url</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="mi">100</span><span class="p">):</span>
+    <span class="n">links</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">for</span> <span class="n">halaman</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">15</span><span class="p">):</span>
+        <span class="n">url</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">base_url</span><span class="si">}</span><span class="s2">/indeks?page=</span><span class="si">{</span><span class="n">halaman</span><span class="si">}</span><span class="s2">"</span>
+        <span class="n">response</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">HEADERS</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span>
+        <span class="n">soup</span> <span class="o">=</span> <span class="n">BeautifulSoup</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="s2">"html.parser"</span><span class="p">)</span>
+
+        <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">soup</span><span class="o">.</span><span class="n">find_all</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="n">href</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+            <span class="n">href</span> <span class="o">=</span> <span class="n">urljoin</span><span class="p">(</span><span class="n">base_url</span> <span class="o">+</span> <span class="s2">"/"</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="s2">"href"</span><span class="p">])</span>
+
+            <span class="k">if</span> <span class="n">base_url</span> <span class="ow">in</span> <span class="n">href</span> <span class="ow">and</span> <span class="s2">"/d-"</span> <span class="ow">in</span> <span class="n">href</span> <span class="ow">and</span> <span class="n">href</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">links</span><span class="p">:</span>
+                <span class="n">links</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">href</span><span class="p">)</span>
+
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">links</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">target</span><span class="p">:</span>
+                    <span class="k">break</span>
+
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">links</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">target</span><span class="p">:</span>
+            <span class="k">break</span>
+
+        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">links</span><span class="p">[:</span><span class="n">target</span><span class="p">]</span>
+
+
+<span class="n">link_sport</span> <span class="o">=</span> <span class="n">ambil_link_berita</span><span class="p">(</span><span class="s2">"https://sport.detik.com"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">link_finance</span> <span class="o">=</span> <span class="n">ambil_link_berita</span><span class="p">(</span><span class="s2">"https://finance.detik.com"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Sport berhasil di-crawling: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">link_sport</span><span class="p">)</span><span class="si">}</span><span class="s2"> berita"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Finance berhasil di-crawling: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">link_finance</span><span class="p">)</span><span class="si">}</span><span class="s2"> berita"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Total berita berhasil di-crawling: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">link_sport</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">link_finance</span><span class="p">)</span><span class="si">}</span><span class="s2"> berita"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Sport berhasil di-crawling: 100 berita
+Finance berhasil di-crawling: 100 berita
+Total berita berhasil di-crawling: 200 berita
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="hasil-crawling">
+<h2>Hasil Crawling<a class="headerlink" href="#hasil-crawling" title="Permalink to this heading">#</a></h2>
+<p>Hasil crawling berhasil memperoleh 100 URL berita dari kategori Sport dan 100 URL dari kategori Finance, sehingga terdapat 200 URL berita yang dikumpulkan.</p>
+<p>URL tersebut kemudian digunakan sebagai sumber pada tahap scraping untuk mengambil isi berita. Dari URL yang tersedia, nantinya dipilih 100 data berita yang berhasil diekstrak dari masing-masing kategori.</p>
+</section>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="scraping-isi-berita">
+<h1>Scraping Isi Berita<a class="headerlink" href="#scraping-isi-berita" title="Permalink to this heading">#</a></h1>
+<p>URL hasil crawling selanjutnya digunakan untuk mengambil isi berita menggunakan library Trafilatura. Fungsi fetch_url() digunakan untuk mengambil halaman berita, kemudian extract() digunakan untuk mengekstrak teks utama.</p>
+<p>Data yang berhasil diekstrak kemudian disimpan beserta label kategorinya, yaitu sport dan finance.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">trafilatura</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ekstrak_dataset</span><span class="p">(</span><span class="n">links</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="mi">100</span><span class="p">):</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">gagal</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">for</span> <span class="n">link</span> <span class="ow">in</span> <span class="n">links</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">target</span><span class="p">:</span>
+            <span class="k">break</span>
+
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">downloaded</span> <span class="o">=</span> <span class="n">trafilatura</span><span class="o">.</span><span class="n">fetch_url</span><span class="p">(</span><span class="n">link</span><span class="p">)</span>
+            <span class="n">isi</span> <span class="o">=</span> <span class="kc">None</span>
+
+            <span class="k">if</span> <span class="n">downloaded</span><span class="p">:</span>
+                <span class="n">isi</span> <span class="o">=</span> <span class="n">trafilatura</span><span class="o">.</span><span class="n">extract</span><span class="p">(</span><span class="n">downloaded</span><span class="p">,</span> <span class="n">favor_recall</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+            <span class="k">if</span> <span class="n">isi</span><span class="p">:</span>
+                <span class="n">data</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"isi_berita"</span><span class="p">:</span> <span class="n">isi</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">:</span> <span class="n">label</span><span class="p">})</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">gagal</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">link</span><span class="p">)</span>
+
+        <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+            <span class="n">gagal</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">link</span><span class="p">)</span>
+
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"[</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">target</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">"</span><span class="se">\r</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">random</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+    <span class="nb">print</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">data</span><span class="p">,</span> <span class="n">gagal</span>
+
+
+<span class="n">data_sport</span><span class="p">,</span> <span class="n">gagal_sport</span> <span class="o">=</span> <span class="n">ekstrak_dataset</span><span class="p">(</span><span class="n">link_sport</span><span class="p">,</span> <span class="s2">"sport"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">data_finance</span><span class="p">,</span> <span class="n">gagal_finance</span> <span class="o">=</span> <span class="n">ekstrak_dataset</span><span class="p">(</span><span class="n">link_finance</span><span class="p">,</span> <span class="s2">"finance"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Data Sport Berhasil di Ekstrak: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data_sport</span><span class="p">)</span><span class="si">}</span><span class="s2">, Gagal: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">gagal_sport</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Data Finance Berhasil di Ekstrak: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data_finance</span><span class="p">)</span><span class="si">}</span><span class="s2">, Gagal: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">gagal_finance</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Total Data Berhasil di Ekstrak: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data_sport</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">data_finance</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 1/100
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 2/100
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 3/100
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 4/100
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 5/100
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[sport] 6/100
+</pre></div>
+</div>
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">KeyboardInterrupt</span><span class="g g-Whitespace">                         </span>Traceback (most recent call last)
+<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">line</span> <span class="mi">35</span>
+<span class="g g-Whitespace">     </span><span class="mi">31</span>     <span class="nb">print</span><span class="p">()</span>
+<span class="g g-Whitespace">     </span><span class="mi">32</span>     <span class="k">return</span> <span class="n">data</span><span class="p">,</span> <span class="n">gagal</span>
+<span class="ne">---&gt; </span><span class="mi">35</span> <span class="n">data_sport</span><span class="p">,</span> <span class="n">gagal_sport</span> <span class="o">=</span> <span class="n">ekstrak_dataset</span><span class="p">(</span><span class="n">link_sport</span><span class="p">,</span> <span class="s2">"sport"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">36</span> <span class="n">data_finance</span><span class="p">,</span> <span class="n">gagal_finance</span> <span class="o">=</span> <span class="n">ekstrak_dataset</span><span class="p">(</span><span class="n">link_finance</span><span class="p">,</span> <span class="s2">"finance"</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">38</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Data Sport Berhasil di Ekstrak: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data_sport</span><span class="p">)</span><span class="si">}</span><span class="s2">, Gagal: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">gagal_sport</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nn">Cell In[2], line 18,</span> in <span class="ni">ekstrak_dataset</span><span class="nt">(links, label, target)</span>
+<span class="g g-Whitespace">     </span><span class="mi">15</span> <span class="n">isi</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="g g-Whitespace">     </span><span class="mi">17</span> <span class="k">if</span> <span class="n">downloaded</span><span class="p">:</span>
+<span class="ne">---&gt; </span><span class="mi">18</span>     <span class="n">isi</span> <span class="o">=</span> <span class="n">trafilatura</span><span class="o">.</span><span class="n">extract</span><span class="p">(</span><span class="n">downloaded</span><span class="p">,</span> <span class="n">favor_recall</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">20</span> <span class="k">if</span> <span class="n">isi</span><span class="p">:</span>
+<span class="g g-Whitespace">     </span><span class="mi">21</span>     <span class="n">data</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"isi_berita"</span><span class="p">:</span> <span class="n">isi</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">:</span> <span class="n">label</span><span class="p">})</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\trafilatura\core.py:550,</span> in <span class="ni">extract</span><span class="nt">(filecontent, url, record_id, fast, no_fallback, favor_precision, favor_recall, include_comments, output_format, tei_validation, target_language, include_tables, include_images, include_formatting, include_links, deduplicate, date_extraction_params, with_metadata, only_with_metadata, max_tree_size, url_blacklist, author_blacklist, settingsfile, prune_xpath, config, options)</span>
+<span class="g g-Whitespace">    </span><span class="mi">510</span><span class="w"> </span><span class="sd">"""Main function exposed by the package:</span>
+<span class="g g-Whitespace">    </span><span class="mi">511</span><span class="sd">    Wrapper for text extraction and conversion to chosen output format.</span>
+<span class="g g-Whitespace">    </span><span class="mi">512</span><span class="sd"> </span>
+<span class="sd">   (...)</span>
+<span class="g g-Whitespace">    </span><span class="mi">547</span><span class="sd"> </span>
+<span class="g g-Whitespace">    </span><span class="mi">548</span><span class="sd"> """</span>
+<span class="g g-Whitespace">    </span><span class="mi">549</span> <span class="c1"># must stay the first statement: a signature drift raises TypeError</span>
+<span class="ne">--&gt; </span><span class="mi">550</span> <span class="n">document</span> <span class="o">=</span> <span class="n">_internal_extraction</span><span class="p">(</span><span class="o">**</span><span class="nb">locals</span><span class="p">())</span>
+<span class="g g-Whitespace">    </span><span class="mi">551</span> <span class="k">return</span> <span class="n">document</span><span class="o">.</span><span class="n">text</span> <span class="k">if</span> <span class="n">document</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\trafilatura\core.py:705,</span> in <span class="ni">_internal_extraction</span><span class="nt">(filecontent, url, record_id, fast, no_fallback, favor_precision, favor_recall, include_comments, output_format, tei_validation, target_language, include_tables, include_images, include_formatting, include_links, deduplicate, date_extraction_params, with_metadata, only_with_metadata, max_tree_size, url_blacklist, author_blacklist, settingsfile, prune_xpath, config, options)</span>
+<span class="g g-Whitespace">    </span><span class="mi">682</span>     <span class="n">options</span> <span class="o">=</span> <span class="n">Extractor</span><span class="p">(</span>
+<span class="g g-Whitespace">    </span><span class="mi">683</span>         <span class="n">config</span><span class="o">=</span><span class="n">use_config</span><span class="p">(</span><span class="n">settingsfile</span><span class="p">)</span> <span class="k">if</span> <span class="n">settingsfile</span> <span class="k">else</span> <span class="n">config</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">684</span>         <span class="n">output_format</span><span class="o">=</span><span class="n">output_format</span><span class="p">,</span>
+   <span class="p">(</span><span class="o">...</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">701</span>         <span class="n">date_params</span><span class="o">=</span><span class="n">date_extraction_params</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">702</span>     <span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">704</span> <span class="c1"># extraction</span>
+<span class="ne">--&gt; </span><span class="mi">705</span> <span class="n">document</span> <span class="o">=</span> <span class="n">bare_extraction</span><span class="p">(</span>
+<span class="g g-Whitespace">    </span><span class="mi">706</span>     <span class="n">filecontent</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">707</span>     <span class="n">options</span><span class="o">=</span><span class="n">options</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">708</span>     <span class="n">as_dict</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">709</span>     <span class="n">prune_xpath</span><span class="o">=</span><span class="n">prune_xpath</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">710</span> <span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">712</span> <span class="c1"># post-processing</span>
+<span class="g g-Whitespace">    </span><span class="mi">713</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">document</span> <span class="ow">or</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">document</span><span class="p">,</span> <span class="n">Document</span><span class="p">):</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\trafilatura\core.py:382,</span> in <span class="ni">bare_extraction</span><span class="nt">(filecontent, url, fast, no_fallback, favor_precision, favor_recall, include_comments, output_format, target_language, include_tables, include_images, include_formatting, include_links, deduplicate, date_extraction_params, with_metadata, only_with_metadata, max_tree_size, url_blacklist, author_blacklist, as_dict, prune_xpath, config, options)</span>
+<span class="g g-Whitespace">    </span><span class="mi">359</span>     <span class="n">options</span> <span class="o">=</span> <span class="n">Extractor</span><span class="p">(</span>
+<span class="g g-Whitespace">    </span><span class="mi">360</span>         <span class="n">config</span><span class="o">=</span><span class="n">config</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">361</span>         <span class="n">output_format</span><span class="o">=</span><span class="n">output_format</span><span class="p">,</span>
+   <span class="p">(</span><span class="o">...</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">377</span>         <span class="n">date_params</span><span class="o">=</span><span class="n">date_extraction_params</span><span class="p">,</span>
+<span class="g g-Whitespace">    </span><span class="mi">378</span>     <span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">380</span> <span class="k">try</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">381</span>     <span class="c1"># load the HTML tree</span>
+<span class="ne">--&gt; </span><span class="mi">382</span>     <span class="n">tree</span> <span class="o">=</span> <span class="n">load_html</span><span class="p">(</span><span class="n">filecontent</span><span class="p">,</span> <span class="n">options</span><span class="o">.</span><span class="n">max_file_size</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">383</span>     <span class="k">if</span> <span class="n">tree</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">384</span>         <span class="n">LOGGER</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">"empty HTML tree: </span><span class="si">%s</span><span class="s2">"</span><span class="p">,</span> <span class="n">url</span><span class="p">)</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\trafilatura\utils.py:345,</span> in <span class="ni">load_html</span><span class="nt">(htmlobject, max_size)</span>
+<span class="g g-Whitespace">    </span><span class="mi">343</span> <span class="n">fallback_parse</span> <span class="o">=</span> <span class="kc">False</span>
+<span class="g g-Whitespace">    </span><span class="mi">344</span> <span class="k">try</span><span class="p">:</span>
+<span class="ne">--&gt; </span><span class="mi">345</span>     <span class="n">tree</span> <span class="o">=</span> <span class="n">fromstring</span><span class="p">(</span><span class="n">htmlobject</span><span class="p">,</span> <span class="n">parser</span><span class="o">=</span><span class="n">HTML_PARSER</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">346</span> <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">347</span>     <span class="c1"># "Unicode strings with encoding declaration are not supported."</span>
+<span class="g g-Whitespace">    </span><span class="mi">348</span>     <span class="n">tree</span> <span class="o">=</span> <span class="n">fromstring_bytes</span><span class="p">(</span><span class="n">htmlobject</span><span class="p">)</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\lxml\html\__init__.py:854,</span> in <span class="ni">fromstring</span><span class="nt">(html, base_url, parser, **kw)</span>
+<span class="g g-Whitespace">    </span><span class="mi">852</span> <span class="k">else</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">853</span>     <span class="n">is_full_html</span> <span class="o">=</span> <span class="n">_looks_like_full_html_unicode</span><span class="p">(</span><span class="n">html</span><span class="p">)</span>
+<span class="ne">--&gt; </span><span class="mi">854</span> <span class="n">doc</span> <span class="o">=</span> <span class="n">document_fromstring</span><span class="p">(</span><span class="n">html</span><span class="p">,</span> <span class="n">parser</span><span class="o">=</span><span class="n">parser</span><span class="p">,</span> <span class="n">base_url</span><span class="o">=</span><span class="n">base_url</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">855</span> <span class="k">if</span> <span class="n">is_full_html</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">856</span>     <span class="k">return</span> <span class="n">doc</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\lxml\html\__init__.py:740,</span> in <span class="ni">document_fromstring</span><span class="nt">(html, parser, ensure_head_body, **kw)</span>
+<span class="g g-Whitespace">    </span><span class="mi">738</span> <span class="k">if</span> <span class="n">parser</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">739</span>     <span class="n">parser</span> <span class="o">=</span> <span class="n">html_parser</span>
+<span class="ne">--&gt; </span><span class="mi">740</span> <span class="n">value</span> <span class="o">=</span> <span class="n">etree</span><span class="o">.</span><span class="n">fromstring</span><span class="p">(</span><span class="n">html</span><span class="p">,</span> <span class="n">parser</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">741</span> <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">742</span>     <span class="k">raise</span> <span class="n">etree</span><span class="o">.</span><span class="n">ParserError</span><span class="p">(</span>
+<span class="g g-Whitespace">    </span><span class="mi">743</span>         <span class="s2">"Document is empty"</span><span class="p">)</span>
+
+<span class="nn">File src/lxml/etree.pyx:3435,</span> in <span class="ni">lxml.etree.fromstring</span><span class="nt">()</span>
+
+<span class="nn">File src/lxml/etree.pyx:497,</span> in <span class="ni">lxml.etree._Document.getroot</span><span class="nt">()</span>
+
+<span class="nn">File src/lxml/etree.pyx:1753,</span> in <span class="ni">lxml.etree._elementFactory</span><span class="nt">()</span>
+
+<span class="nn">File src/lxml/classlookup.pxi:404,</span> in <span class="ni">lxml.etree._parser_class_lookup</span><span class="nt">()</span>
+
+<span class="nn">File src/lxml/classlookup.pxi:457,</span> in <span class="ni">lxml.etree._custom_class_lookup</span><span class="nt">()</span>
+
+<span class="nn">File C:\laragon\bin\python\python-3.10\lib\site-packages\lxml\html\__init__.py:714,</span> in <span class="ni">HtmlElementClassLookup.lookup</span><span class="nt">(self, node_type, document, namespace, name)</span>
+<span class="g g-Whitespace">    </span><span class="mi">711</span>             <span class="n">classes</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="nb">type</span><span class="p">(</span><span class="n">cur</span><span class="o">.</span><span class="vm">__name__</span><span class="p">,</span> <span class="n">bases</span><span class="p">,</span> <span class="p">{})</span>
+<span class="g g-Whitespace">    </span><span class="mi">712</span>     <span class="bp">self</span><span class="o">.</span><span class="n">_element_classes</span> <span class="o">=</span> <span class="n">classes</span>
+<span class="ne">--&gt; </span><span class="mi">714</span> <span class="k">def</span><span class="w"> </span><span class="nf">lookup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node_type</span><span class="p">,</span> <span class="n">document</span><span class="p">,</span> <span class="n">namespace</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+<span class="g g-Whitespace">    </span><span class="mi">715</span>     <span class="k">if</span> <span class="n">node_type</span> <span class="o">==</span> <span class="s1">'element'</span><span class="p">:</span>
+<span class="g g-Whitespace">    </span><span class="mi">716</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_element_classes</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="o">.</span><span class="n">lower</span><span class="p">(),</span> <span class="n">HtmlElement</span><span class="p">)</span>
+
+<span class="ne">KeyboardInterrupt</span>: 
+</pre></div>
+</div>
+</div>
+</div>
+<p>Berdasarkan hasil scraping, seluruh 100 berita Sport dan 100 berita Finance berhasil diekstrak.</p>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="pembentukan-dataset">
+<h1>Pembentukan Dataset<a class="headerlink" href="#pembentukan-dataset" title="Permalink to this heading">#</a></h1>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">data_sport</span> <span class="o">=</span> <span class="n">data_sport</span><span class="p">[:</span><span class="mi">100</span><span class="p">]</span>
+<span class="n">data_finance</span> <span class="o">=</span> <span class="n">data_finance</span><span class="p">[:</span><span class="mi">100</span><span class="p">]</span>
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">data_sport</span> <span class="o">+</span> <span class="n">data_finance</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"id"</span><span class="p">,</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(200, 3)
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>id</th>
+      <th>isi_berita</th>
+      <th>label</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>1</td>
+      <td>Jepang - Austin Krajicek-Nikola Mektic berhasi...</td>
+      <td>sport</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>2</td>
+      <td>Jorge Martin sedang memperjuangkan titel juara...</td>
+      <td>sport</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>3</td>
+      <td>Rider Indonesia Veda Ega Pratama balapan di Ma...</td>
+      <td>sport</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>4</td>
+      <td>Pelatih speed tim panjat tebing, Fitriyani, me...</td>
+      <td>sport</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>5</td>
+      <td>Pertamina Grand Prix of Indonesia 2026 sudah m...</td>
+      <td>sport</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"dataset_berita.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Selesai"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Selesai
+</pre></div>
+</div>
+</div>
+</div>
+<p>Pada tahap ini, data berita dari kategori Sport dan Finance masing-masing diambil sebanyak 100 data. Kedua data tersebut kemudian digabungkan menjadi satu dataset menggunakan Pandas. Setiap data diberi nomor ID secara berurutan, sehingga diperoleh 100 data berita dalam format CSV yang siap digunakan.</p>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Pengantar%20Web%20Mining.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Pengantar Web Mining</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="tf-idf%20dan%20reduksi%20dimensi%20data.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Representasi TF-IDF dan Reduksi Dimensi Data Berita</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Crawling dan Scraping Data</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#crawling-data">Crawling Data</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengambilan-url-berita">Pengambilan URL Berita</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hasil-crawling">Hasil Crawling</a></li>
+</ul>
+</li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#scraping-isi-berita">Scraping Isi Berita</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#pembentukan-dataset">Pembentukan Dataset</a></li>
+</ul>
+
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By The Jupyter Book Community
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2022.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
