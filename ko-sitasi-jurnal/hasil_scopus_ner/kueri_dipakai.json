@@ -1,0 +1,16 @@
+{
+  "tahun_mulai": 2021,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"named entity recognition\" OR \"NER\" OR \"information extraction\") AND (\"unified NER\" OR \"unified named entity recognition\" OR \"flat NER\" OR \"nested NER\" OR \"discontinuous NER\" OR \"nested named entity recognition\" OR \"discontinuous named entity recognition\" OR \"word-word relation\" OR \"word pair classification\" OR \"grid tagging\" OR \"W2NER\") AND (\"deep learning\" OR \"BERT\" OR \"Transformer\" OR \"BiLSTM\" OR \"biaffine\" OR \"neural network\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"named entity recognition\" OR \"NER\" OR \"information extraction\") AND TS=(\"unified NER\" OR \"unified named entity recognition\" OR \"flat NER\" OR \"nested NER\" OR \"discontinuous NER\" OR \"nested named entity recognition\" OR \"discontinuous named entity recognition\" OR \"word-word relation\" OR \"word pair classification\" OR \"grid tagging\" OR \"W2NER\") AND TS=(\"deep learning\" OR \"BERT\" OR \"Transformer\" OR \"BiLSTM\" OR \"biaffine\" OR \"neural network\")",
+  "sciencedirect": [
+    {
+      "title": "\"named entity recognition\" OR \"NER\" OR \"information extraction\"",
+      "qs": "(\"unified NER\" OR \"flat NER\" OR \"nested NER\" OR \"discontinuous NER\") AND (\"deep learning\" OR \"BERT\" OR \"Transformer\" OR \"BiLSTM\")"
+    },
+    {
+      "title": "\"named entity recognition\" OR \"NER\" OR \"information extraction\"",
+      "qs": "(\"word-word relation\" OR \"word pair classification\" OR \"grid tagging\" OR \"W2NER\") AND (\"deep learning\" OR \"BERT\" OR \"Transformer\" OR \"biaffine\" OR \"neural network\")"
+    }
+  ]
+}
