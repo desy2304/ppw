@@ -5,6 +5,7 @@ from typing import Any, Dict, List, Tuple
 
 import networkx as nx
 import pandas as pd
+from pyvis.network import Network
 
 
 def normalize_data(df_corpus, df_refs):
@@ -610,40 +611,110 @@ def _short_venue(name: str) -> str:
     return name if len(name) <= 28 else name[:25] + "..."
 
 
-def render_visjs_html(nodes_list: List[Dict[str, Any]], edges_list: List[Dict[str, Any]], height: str = "600px", physics: bool = True) -> str:
-    """Bangun kode HTML interaktif Vis.js mandiri untuk disematkan ke Streamlit."""
-    nodes_json = json.dumps(nodes_list).replace("<", "\\u003c")
-    edges_json = json.dumps(edges_list).replace("<", "\\u003c")
-    physics_str = "true" if physics else "false"
-    return f"""
-    <!DOCTYPE html>
-    <html>
-    <head>
-      <meta charset="utf-8">
-      <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
-      <style>
-        body, html {{ margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #ffffff; font-family: Segoe UI, sans-serif; }}
-        #mynetwork {{ width: 100%; height: {height}; border: 1px solid #e5e7eb; border-radius: 8px; }}
-      </style>
-    </head>
-    <body>
-      <div id="mynetwork"></div>
-      <script>
-        var nodes = new vis.DataSet({nodes_json});
-        var edges = new vis.DataSet({edges_json});
-        var container = document.getElementById('mynetwork');
-        var data = {{ nodes: nodes, edges: edges }};
-        var options = {{
-          nodes: {{ shape: 'dot', shadow: true, font: {{ size: 12, color: '#1F2937' }} }},
-          edges: {{ smooth: {{ type: 'continuous' }}, color: {{ opacity: 0.45 }} }},
-          physics: {{ enabled: {physics_str}, barnesHut: {{ gravitationalConstant: -4500, centralGravity: 0.3, springLength: 145 }} }},
-          interaction: {{ hover: true, tooltipDelay: 100, navigationButtons: true }}
-        }};
-        new vis.Network(container, data, options);
-      </script>
-    </body>
-    </html>
-    """
+
+def render_visjs_html(
+    nodes_list: List[Dict[str, Any]],
+    edges_list: List[Dict[str, Any]],
+    height: str = "600px",
+    physics: bool = True
+) -> str:
+
+    directed = any(
+        "arrows" in edge for edge in edges_list
+    )
+
+    net = Network(
+        height="600px",
+        width="100%",
+        directed=directed,
+        bgcolor="#ffffff",
+        font_color="black",
+        cdn_resources="in_line"
+    )
+
+    net.barnes_hut()
+
+    # Konfigurasi node
+    for node in nodes_list:
+
+        options = dict(node)
+        node_id = options.pop("id")
+
+        options.setdefault("label", str(node_id))
+        options.setdefault("color", "#87CEEB")
+        options.setdefault("size", 15)
+
+        options["shape"] = "dot"
+        options["shadow"] = False
+
+        options["font"] = {
+            "size": 12,
+            "color": "#000000",
+            "face": "Arial"
+        }
+
+        net.add_node(node_id, **options)
+
+    # Konfigurasi hubungan
+    for edge in edges_list:
+
+        options = dict(edge)
+
+        source = options.pop("from")
+        target = options.pop("to")
+
+        options.setdefault("color", "#94a3b8")
+
+        options["smooth"] = False
+
+        net.add_edge(
+            source,
+            target,
+            **options
+        )
+
+    # Konfigurasi visualisasi
+    graph_options = {
+        "nodes": {
+            "shape": "dot",
+            "borderWidth": 1,
+            "shadow": False
+        },
+        "edges": {
+            "smooth": False,
+            "scaling": {
+                "min": 0.5,
+                "max": 4
+            }
+        },
+        "physics": {
+            "enabled": physics,
+            "solver": "barnesHut",
+            "barnesHut": {
+                "gravitationalConstant": -80000,
+                "centralGravity": 0.3,
+                "springLength": 250,
+                "springConstant": 0.001,
+                "damping": 0.09
+            },
+            "stabilization": {
+                "enabled": True,
+                "iterations": 1000
+            }
+        },
+        "interaction": {
+            "hover": True,
+            "dragNodes": True,
+            "dragView": True,
+            "zoomView": True,
+            "navigationButtons": False,
+            "tooltipDelay": 100
+        }
+    }
+
+    net.set_options(json.dumps(graph_options))
+
+    return net.generate_html()
 
 
 def build_paper_visjs(paper_graph_res: Dict[str, Any], physics: bool = True, max_nodes: int = 90) -> str:

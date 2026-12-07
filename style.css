@@ -1,0 +1,135 @@
+
+/* Background utama */
+.stApp {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+/* Layout konten */
+.block-container {
+    max-width: 1600px;
+    padding: 2rem 2rem 2rem 2rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #f1f5f9;
+    border-right: 1px solid #e2e8f0;
+}
+
+/* Header tetap tersedia untuk navigasi */
+[data-testid="stHeader"] {
+    background-color: transparent;
+}
+
+[data-testid="stDecoration"] {
+    display: none;
+}
+
+/* Jarak antar komponen */
+[data-testid="stVerticalBlock"] {
+    gap: 0.8rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+    color: #0f172a !important;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-size: 2rem !important;
+    font-weight: 750 !important;
+}
+
+h2 {
+    font-size: 1.5rem !important;
+}
+
+h3 {
+    font-size: 1.2rem !important;
+}
+
+/* Kartu statistik */
+[data-testid="stMetric"] {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 4px rgba(15,23,42,0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748b;
+}
+
+[data-testid="stMetricValue"] {
+    color: #0f172a;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* Tab analisis */
+.stTabs [role="tablist"] {
+    gap: 5px;
+    background-color: #ffffff;
+    padding: 5px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.stTabs [role="tab"] {
+    padding: 8px 12px;
+    border-radius: 6px;
+    min-height: 38px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #dbeafe !important;
+    color: #2563eb !important;
+}
+
+/* Visualisasi jaringan */
+iframe {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Tabel */
+[data-testid="stDataFrame"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Tombol */
+.stDownloadButton button,
+button[kind="primary"] {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+}
+
+.stDownloadButton button p,
+button[kind="primary"] p {
+    color: #ffffff !important;
+}
+
+/* Garis pemisah */
+hr {
+    margin: 0.75rem 0 !important;
+    border-color: #e2e8f0;
+}
+
+footer {
+    visibility: hidden;
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

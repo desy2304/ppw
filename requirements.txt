@@ -1,0 +1,11 @@
+
+streamlit>=1.45.1,<2
+pandas
+numpy
+networkx
+requests
+urllib3
+matplotlib
+pyvis
+beautifulsoup4
+scipy
