@@ -1,0 +1,1265 @@
+TY  - JOUR
+TI  - Candidate region aware nested named entity recognition
+AU  - Jiang, D
+AU  - Ren, HP
+AU  - Cai, Y
+AU  - Xu, JY
+AU  - Liu, YX
+AU  - Leung, HF
+PY  - 2021
+T2  - Neural Networks
+KW  - Named entity recognition
+KW  - Sequence labeling
+KW  - Multi-task learning
+DO  - 10.1016/j.neunet.2021.02.019
+SN  - 08936080
+DB  - Scopus; WoS
+AN  - 2-s2.0-85108062810
+ER  - 
+
+TY  - CONF
+TI  - BDCP: An Improved Nested Named Entity Recognition Model Based on LSTM
+AU  - Zhou L.
+PY  - 2021
+T2  - Proceedings 2021 IEEE 6th International Conference on Data Science in Cyberspace DSC 2021
+AB  - In construction of knowledge graphs (KGs), named entity recognition (NER) is a sub-task to identify the boundaries of entities with special meaning and predict their categories in texts. The instance that an entity contains one or more entities is called nested entity. The current work on NER usually ignores the nested NER. We propose an improved model named Boundary Detection and Category Prediction (BDCP) for Nested NER. Our model uses LSTM to extract the contextual features of the sequence, and uses boundary detection unit to mark the boundaries of entities in the text. By introducing boundary detection unit, our model extracts the boundaries of entities and restrict the number of candidate entities. We also design a layer-by-layer decoding module by boundary detection unit for Nested NER. Experiments on Nested NER datasets named GENIA [1] demonstrate the effectiveness of our model on nested NER.
+DO  - 10.1109/dsc53577.2021.00055
+DB  - Scopus
+AN  - 2-s2.0-85128702182
+ER  - 
+
+TY  - CONF
+TI  - Span-Based Nested Named Entity Recognition with Pretrained Language Model
+AU  - Liu C.
+PY  - 2021
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-030-73197-7_42
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85104786283
+ER  - 
+
+TY  - CONF
+TI  - A Sequence-to-Set Network for Nested Named Entity Recognition
+AU  - Tan Z.
+PY  - 2021
+T2  - Ijcai International Joint Conference on Artificial Intelligence
+AB  - Named entity recognition (NER) is a widely studied task in natural language processing. Recently, a growing number of studies have focused on the nested NER. The span-based methods, considering the entity recognition as a span classification task, can deal with nested entities naturally. But they suffer from the huge search space and the lack of interactions between entities. To address these issues, we propose a novel sequence-to-set neural network for nested NER. Instead of specifying candidate spans in advance, we provide a fixed set of learnable vectors to learn the patterns of the valuable spans. We utilize a non-autoregressive decoder to predict the final set of entities in one pass, in which we are able to capture dependencies between entities. Compared with the sequence-to-sequence method, our model is more suitable for such unordered recognition task as it is insensitive to the label order. In addition, we utilize the loss function based on bipartite matching to compute the overall training loss. Experimental results show that our proposed model achieves state-of-the-art on three nested NER corpora: ACE 2004, ACE 2005 and KBP 2017. The code is available at https://github.com/zqtan1024/sequence-to-set.
+DO  - 10.24963/ijcai.2021/542
+SN  - 10450823
+DB  - Scopus
+AN  - 2-s2.0-85117758605
+ER  - 
+
+TY  - CONF
+TI  - A Nested Named Entity Recognition Method for Traditional Chinese Medicine Records
+AU  - Xu H.
+PY  - 2021
+T2  - Communications in Computer and Information Science
+DO  - 10.1007/978-3-030-78615-1_43
+SN  - 18650929
+DB  - Scopus
+AN  - 2-s2.0-85112040444
+ER  - 
+
+TY  - CONF
+TI  - Effect of Depth Order on Iterative Nested Named Entity Recognition Models
+AU  - Wajsbürt P.
+PY  - 2021
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-3-030-77211-6_50
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85111389101
+ER  - 
+
+TY  - CONF
+TI  - Recognition of Nested Entity with Dependency Information
+AU  - Xia Y.
+PY  - 2021
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-3-030-88480-2_25
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85118190854
+ER  - 
+
+TY  - CONF
+TI  - Data Augmentation in Training Neural-Network Language Model for Ontology Population
+AU  - Lomov P.
+PY  - 2021
+T2  - Lecture Notes in Networks and Systems
+DO  - 10.1007/978-3-030-90321-3_55
+SN  - 23673370
+DB  - Scopus
+AN  - 2-s2.0-85120694922
+ER  - 
+
+TY  - CONF
+TI  - Chinese Medical Named Entity Recognition Method Based on Word-Word Relationship
+AU  - Li L.
+PY  - 2022
+T2  - Advances in Transdisciplinary Engineering
+AB  - To solve the problem that the current deep learning method is difficult to deal with the recognition of nested entities in Chinese medical text, a deep learning model based on word-word relationship is introduced, and the relationship between words is built by multi-granularity 2D graphs to improve the recognition of nested entities. First, we use BERT (Bidirectional Encoder Representation from Transformers) for pre-training, then we use BiLSTM (directional Long Short-Term Memory) to extract the context information. Then, we merge the token representation information, the word distance information and the word regional information, through use a multi-granularity hole convolution to obtain the role information of different words. Finally, we use decoding layer to predict entity relationships and decode the result. This model is tested on the CMeEE Chinese medical dataset. Compared with the popularity models such as BiLSTM-CRF (Conditional Random Field) and BERT-BiLSTM-CRF, the F1 value is improved by 2.52%. Experimental results show that for Chinese medical named entity recognition with nested entities, this model can better recognize the medical entities in Chinese medical text.
+DO  - 10.3233/atde220541
+SN  - 2352751X
+DB  - Scopus
+AN  - 2-s2.0-85141665750
+ER  - 
+
+TY  - JOUR
+TI  - Handling negative samples problems in span-based nested named entity recognition
+AU  - Liu, CX
+AU  - Fan, HJ
+AU  - Liu, JF
+PY  - 2022
+T2  - Neurocomputing
+KW  - Natural language processing
+KW  - Nested named entity recognition
+KW  - Span-based model
+KW  - Multi-task learning
+KW  - Negative samples
+DO  - 10.1016/j.neucom.2022.07.012
+SN  - 09252312
+DB  - Scopus; WoS
+AN  - 2-s2.0-85134793852
+ER  - 
+
+TY  - CONF
+TI  - Unified Named Entity Recognition asWord-Word Relation Classification
+AU  - Li J.
+PY  - 2022
+T2  - Proceedings of the 36th Aaai Conference on Artificial Intelligence Aaai 2022
+AB  - So far, named entity recognition (NER) has been involved with three major types, including flat, overlapped (aka. nested), and discontinuous NER, which have mostly been studied individually. Recently, a growing interest has been built for unified NER, tackling the above three jobs concurrently with one single model. Current best-performing methods mainly include span-based and sequence-to-sequence models, where unfortunately the former merely focus on boundary identification and the latter may suffer from exposure bias. In this work, we present a novel alternative by modeling the unified NER as word-word relation classification, namely W^2NER. The architecture resolves the kernel bottleneck of unified NER by effectively modeling the neighboring relations between entity words with Next-Neighboring-Word (NNW) and Tail-Head-Word-* (THW-*) relations. Based on the W^2NER scheme we develop a neural framework, in which the unified NER is modeled as a 2D grid of word pairs. We then propose multi-granularity 2D convolutions for better refining the grid representations. Finally, a co-predictor is used to sufficiently reason the word-word relations. We perform extensive experiments on 14 widely-used benchmark datasets for flat, overlapped, and discontinuous NER (8 English and 6 Chinese datasets), where our model beats all the current top-performing baselines, pushing the state-of-the-art performances of unified NER.
+DO  - 10.1609/aaai.v36i10.21344
+DB  - Scopus
+AN  - 2-s2.0-85141914307
+ER  - 
+
+TY  - CONF
+TI  - Trigger-GNN: A Trigger-Based Graph Neural Network for Nested Named Entity Recognition
+AU  - Sui Y.
+PY  - 2022
+T2  - Proceedings of the International Joint Conference on Neural Networks
+AB  - Nested named entity recognition (NER) aims to identify the entity boundaries and recognize categories of the named entities in a complex hierarchical sentence. Some works have been done using character-level, word-level, or lexicon-level based models. However, such researches ignore the role of the complementary annotations. In this paper, we propose a trigger-based graph neural network (Trigger-GNN) to leverage the nested NER. It obtains the complementary annotation embeddings through entity trigger encoding and semantic matching, and tackle nested entity utilizing an efficient graph message passing architecture, aggregation-update mode. We posit that using entity triggers as external annotations can add in complementary supervision signals on the whole sentences. It helps the model to learn and generalize more efficiently and cost-effectively. Experiments show that the Trigger-GNN consistently outperforms the baselines on four public NER datasets, and it can effectively alleviate the nested NER.
+DO  - 10.1109/ijcnn55064.2022.9892555
+SN  - 21614393
+DB  - Scopus
+AN  - 2-s2.0-85140784246
+ER  - 
+
+TY  - CONF
+TI  - Nested Named Entity Recognition with Span-level Graphs
+AU  - Wan J.
+PY  - 2022
+T2  - Proceedings of the Annual Meeting of the Association for Computational Linguistics
+AB  - Span-based methods with the neural networks backbone have great potential for the nested named entity recognition (NER) problem. However, they face problems such as degenerating when positive instances and negative instances largely overlap. Besides, the generalization ability matters a lot in nested NER, as a large proportion of entities in the test set hardly appear in the training set. In this work, we try to improve the span representation by utilizing retrieval-based span-level graphs, connecting spans and entities in the training data based on n -gram features. Specifically, we build the entity-entity graph and span-entity graph globally based on n -gram similarity to integrate the information of similar neighbor entities into the span representation. To evaluate our method, we conduct experiments on three common nested NER datasets, ACE2004, ACE2005, and GENIA datasets. Experimental results show that our method achieves general improvements on all three benchmarks (+ 0.30 ∼ 0.85 micro-F1), and obtains special superiority on low frequency entities (+ 0.56 ∼ 2.08 recall).
+DO  - 10.18653/v1/2022.acl-long.63
+SN  - 0736587X
+DB  - Scopus
+AN  - 2-s2.0-85136066359
+ER  - 
+
+TY  - CONF
+TI  - Bottom-Up Constituency Parsing and Nested Named Entity Recognition with Pointer Networks
+AU  - Yang S.
+PY  - 2022
+T2  - Proceedings of the Annual Meeting of the Association for Computational Linguistics
+AB  - Constituency parsing and nested named entity recognition (NER) are similar tasks since they both aim to predict a collection of nested and non-crossing spans. In this work, we cast nested NER to constituency parsing and propose a novel pointing mechanism for bottom-up parsing to tackle both tasks. The key idea is based on the observation that if we traverse a constituency tree in post-order, i.e., visiting a parent after its children, then two consecutively visited spans would share a boundary. Our model tracks the shared boundaries and predicts the next boundary at each step by leveraging a pointer network. As a result, it needs only linear steps to parse and thus is efficient. It also maintains a parsing configuration for structural consistency, i.e., always outputting valid trees. Experimentally, our model achieves the state-of-the-art performance on PTB among all BERT-based models (96.01 F1 score) and competitive performance on CTB7 in constituency parsing; and it also achieves strong performance on three benchmark datasets of nested NER: ACE2004, ACE2005, and GENIA. Our code will be available at https://github.com/xxxxx .
+DO  - 10.18653/v1/2022.acl-long.171
+SN  - 0736587X
+DB  - Scopus
+AN  - 2-s2.0-85148212303
+ER  - 
+
+TY  - CONF
+TI  - Wojood: Nested Arabic Named Entity Corpus and Recognition using BERT
+AU  - Jarrar M.
+PY  - 2022
+T2  - 2022 Language Resources and Evaluation Conference Lrec 2022
+DB  - Scopus
+AN  - 2-s2.0-85130988604
+ER  - 
+
+TY  - CONF
+TI  - Context Enhanced and Data Augmented W 2NER System for Named Entity Recognition
+AU  - Ma C.
+PY  - 2022
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-3-031-17189-5_12
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85140795663
+ER  - 
+
+TY  - CONF
+TI  - MNLP at FinCausal2022: Nested NER with a Generative Model
+AU  - Lee J.
+PY  - 2022
+T2  - Proceedings of the Language Resources and Evaluation Conference Lrec 2022 Workshop on 4th Financial Narrative Processing Workshop Fnp 2022
+DB  - Scopus
+AN  - 2-s2.0-85145875304
+ER  - 
+
+TY  - CONF
+TI  - Prompt Enhanced Generative MRC Framework for Pancreatic Cancer NER
+AU  - Tan Z.D.
+PY  - 2022
+T2  - Proceedings 2022 IEEE International Conference on Bioinformatics and Biomedicine Bibm 2022
+AB  - Medical Named Entity Recognition (NER) is a fundamental but challenging task due to the lack of specialized entity datasets like tumor entities, which are often overlapped and discontinuous. In this paper, we propose a novel Prompt Enhanced Generative Machine Reading Comprehension Framework (PGMRC) to improve the overlapped and discontinuous NER performance. Specifically, we formulate NER as a Machine Reading Comprehension (MRC) task and employ a pre-trained encoder-decoder module to generate entity span sequences according to their entity query. In this way, we adopt query to guide the model to focus on answer entities in context, which can naturally solve entity overlap and alleviate the exposure bias of the generative model. Then, we introduce continuous prompts to the self-attention mechanism in Transformer to reduce the dependence on manually constructed queries. In addition, we annotate 875 pathological documents of pancreatic cancer and construct a Chinese pathological NER dataset (PAN) containing overlapped and discontinuous entities. Finally, we conduct our experiments on three widely used benchmarks (GENIA, ACE04, ACE05) and our dataset PAN. Experiments have demonstrated its effectiveness and better performance than state-of-the-art methods.
+DO  - 10.1109/bibm55620.2022.9994986
+DB  - Scopus
+AN  - 2-s2.0-85146641463
+ER  - 
+
+TY  - CONF
+TI  - Word Pair Relation Classification Model for Nested Named Entity Recognition
+AU  - Cui S.
+PY  - 2022
+T2  - 2022 2nd International Conference on Algorithms High Performance Computing and Artificial Intelligence Ahpcai 2022
+AB  - Nested named entity recognition is aimed at overlapping entities. The span-based approach considers nested named entity recognition as a two-stage task: span extraction and span classification. However, this method has some problems such as error propagation and long entity recognition. Therefore, this paper put forward a word pair relationship classification model, which describes nested entities as words and multi relationship classification tasks between words. Firstly, the grid matrix representation of word pairs is constructed by traversing the text. Then, in order to enhance the connection between word and word, the distance information and position information of word pairs are fused into the grid matrix representation of word pairs. Finally, through the grid matrix to prediction category relationships of all pairs of words. The experimental results show that the F1-score of the proposed word pair classification model reaches 77.3% on the nested entity recognition dataset GENIA, and its nested entity recognition ability is superior to the existing models.
+DO  - 10.1109/ahpcai57455.2022.10087531
+DB  - Scopus
+AN  - 2-s2.0-85153971487
+ER  - 
+
+TY  - CONF
+TI  - RuNNE-2022 Shared Task: Recognizing Nested Named Entities
+AU  - Artemova E.
+PY  - 2022
+T2  - Komp Juternaja Lingvistika I Intellektual Nye Tehnologii
+AB  - The RuNNE Shared Task approaches the problem of nested named entity recognition. The annotation schema is designed in such a way, that an entity may partially overlap or even be nested into another entity. This way, the named entity "The Yermolova Theatre" of type ORGANIZATION houses another entity "Yermolova" of type PERSON. We adopt the Russian NEREL dataset (Loukachevitch et al., 2021) for the RuNNE Shared Task. NEREL comprises news texts written in the Russian language and collected from the Wikinews portal. The annotation schema includes 29 entity types. The nestedness of named entities in NEREL reaches up to six levels. The RuNNE Shared Task explores two setups. (i) In the general setup all entities occur more or less with the same frequency.(ii) In the few-shot setup the majority of entity types occur often in the training set. However, some of the entity types are have lower frequency, being thus challenging to recognize. In the test set the frequency of all entity types is even. This paper reports on the results of the RuNNE Shared Task. Overall the shared task has received 156 submissions from nine teams. Half of the submissions outperform a straightforward BERT-based baseline in both setups. This paper overviews the shared task setup and discusses the submitted systems, discovering meaning insights for the problem of nested NER. The links to the evaluation platform and the data from the shared task are available in our github repository.
+DO  - 10.28995/2075-7182-2022-21-33-41
+SN  - 22217932
+DB  - Scopus
+AN  - 2-s2.0-85140870759
+ER  - 
+
+TY  - JOUR
+TI  - A prefix and attention map discrimination fusion guided attention for biomedical named entity recognition
+AU  - Guan, ZY
+AU  - Zhou, XB
+PY  - 2023
+T2  - BMC Bioinformatics
+AB  - BACKGROUND: The biomedical literature is growing rapidly, and it is increasingly important to extract meaningful information from the vast amount of literature. Biomedical named entity recognition (BioNER) is one of the key and fundamental tasks in biomedical text mining. It also acts as a primitive step for many downstream applications such as relation extraction and knowledge base completion. Therefore, the accurate identification of entities in biomedical literature has certain research value. However, this task is challenging due to the insufficiency of sequence labeling and the lack of large-scale labeled training data and domain knowledge. RESULTS: In this paper, we use a novel word-pair classification method, design a simple attention mechanism and propose a novel architecture to solve the research difficulties of BioNER more efficiently without leveraging any external knowledge. Specifically, we break down the limitations of sequence labeling-based approaches by predicting the relationship between word pairs. Based on this, we enhance the pre-trained model BioBERT, through the proposed prefix and attention map dscrimination fusion guided attention and propose the E-BioBERT. Our proposed attention differentiates the distribution of different heads in different layers in the BioBERT, which enriches the diversity of self-attention. Our model is superior to state-of-the-art compared models on five available datasets: BC4CHEMD, BC2GM, BC5CDR-Disease, BC5CDR-Chem, and NCBI-Disease, achieving F1-score of 92.55%, 85.45%, 87.53%, 94.16% and 90.55%, respectively. CONCLUSION: Compared with many previous various models, our method does not require additional training datasets, external knowledge, and complex training process. The experimental results on five BioNER benchmark datasets demonstrate that our model is better at mining semantic information, alleviating the problem of label inconsistency, and has higher entity recognition ability. More importantly, we analyze and demonstrate the effectiveness of our proposed attention.
+KW  - Biomedical named entity recognition
+KW  - E-BioBERT
+KW  - PAMDFGA
+KW  - Word-pair relation classification
+DO  - 10.1186/s12859-023-05172-9
+SN  - 1471-2105
+DB  - Scopus; WoS
+AN  - 2-s2.0-85147717390
+ER  - 
+
+TY  - JOUR
+TI  - T2-NER: A Ṯwo-Stage Span-Based Framework for Unified Named Entity Recognition with Ṯemplates
+AU  - Huang, PX
+AU  - Zhao, X
+AU  - Hu, MH
+AU  - Tan, Z
+AU  - Xiao, WD
+PY  - 2023
+T2  - Transactions of the Association for Computational Linguistics
+AB  - Named Entity Recognition (NER) has so far evolved from the traditional flat NER to overlapped and discontinuous NER. They have mostly been solved separately, with only several exceptions that concurrently tackle three tasks with a single model. The current best-performing method formalizes the unified NER as word-word relation classification, which barely focuses on mention content learning and fails to detect entity mentions comprising a single word. In this paper, we propose a two-stage span-based framework with templates, namely, T2-NER, to resolve the unified NER task. The first stage is to extract entity spans, where flat and overlapped entities can be recognized. The second stage is to classify over all entity span pairs, where discontinuous entities can be recognized. Finally, multi-task learning is used to jointly train two stages. To improve the efficiency of span-based model, we design grouped templates and typed templates for two stages to realize batch computations. We also apply an adjacent packing strategy and a latter packing strategy to model discriminative boundary information and learn better span (pair) representation. Moreover, we introduce the syntax information to enhance our span representation. We perform extensive experiments on eight benchmark datasets for flat, overlapped, and discontinuous NER, where our model beats all the current competitive baselines, obtaining the best performance of unified NER.
+DO  - 10.1162/tacl_a_00602
+SN  - 2307387X
+DB  - Scopus; WoS
+AN  - 2-s2.0-85183376087
+ER  - 
+
+TY  - JOUR
+TI  - An Improved Nested Named-Entity Recognition Model for Subject Recognition Task under Knowledge Base Question Answering
+AU  - Wang, ZM
+AU  - Xu, XR
+AU  - Li, XZ
+AU  - Li, HC
+AU  - Wei, XP
+AU  - Huang, DG
+PY  - 2023
+T2  - Applied Sciences Switzerland
+AB  - In the subject recognition (SR) task under Knowledge Base Question Answering (KBQA), a common method is by training and employing a general flat Named-Entity Recognition (NER) model. However, it is not effective and robust enough in the case that the recognized entity could not be strictly matched to any subjects in the Knowledge Base (KB). Compared to flat NER models, nested NER models show more flexibility and robustness in general NER tasks, whereas it is difficult to employ a nested NER model directly in an SR task. In this paper, we take advantage of features of a nested NER model and propose an Improved Nested NER Model (INNM) for the SR task under KBQA. In our model, each question token is labeled as either an entity token, a start token, or an end token by a modified nested NER model based on semantics. Then, entity candidates would be generated based on such labels, and an approximate matching strategy is employed to score all subjects in the KB based on string similarity to find the best-matched subject. Experimental results show that our model is effective and robust to both single-relation questions and complex questions, which outperforms the baseline flat NER model by a margin of 3.3% accuracy on the SimpleQuestions dataset and a margin of 11.0% accuracy on the WebQuestionsSP dataset.
+KW  - natural language processing
+KW  - knowledge base question answering
+KW  - subject recognition
+KW  - named-entity recognition
+KW  - deep learning
+KW  - robustness
+DO  - 10.3390/app132011249
+SN  - 20763417
+DB  - Scopus; WoS
+AN  - 2-s2.0-85176214964
+ER  - 
+
+TY  - CONF
+TI  - An Evidential Classifier with Multiple Pre-trained Language Models for Nested Named Entity Recognition
+AU  - Liu H.
+PY  - 2023
+T2  - ACM International Conference Proceeding Series
+AB  - Nested named entity recognition (NER) is an important and challenging task in information extraction. One effective approach is to detect regions in sentences that are later classified by neural networks. Since pre-trained language models (PLMs) were proposed, nested NER models have benefited a lot from them. However, it is common that only one PLM is utilized for a given model, and the performance varies with different PLMs. We note that there exist some conflicting predictions which lead to the final variation. Thus, there is still room for investigation as to whether a model could achieve even better performance by conducting a comprehensive analysis of results from various PLMs. In this paper, we propose an evidential classifier with multiple PLMs for nested NER. First, the well-known deep exhaustive model is trained separately with different PLMs, whose predictions are then treated as pieces of evidence that can be represented in the framework of Dempster-Shafer theory. Finally, the pooled evidence is obtained using a combination rule, based on which the inference is performed. Experiments are conducted on the GENIA dataset, and detailed analysis demonstrates the merits of our model.
+DO  - 10.1145/3611450.3611477
+DB  - Scopus
+AN  - 2-s2.0-85171275470
+ER  - 
+
+TY  - CONF
+TI  - EU-BERT: Efficient Unified Named Entity Recognition via Multi-exit BERT
+AU  - Liu X.
+PY  - 2023
+T2  - Proceedings 2023 International Conference on Computers Information Processing and Advanced Education Cipae 2023
+AB  - Named entity recognition (NER) is an important Natural Language Processing (NLP) task with wide application, such as document analysis, knowledge graph and query understanding. Although pretrain-based language models such as BERT has achieved great results on NER task, the large amount of parameters of BERT makes it slow during inference, which limits its usage in industry. Experiments show that the metric of traditional early exiting has great defects. In this work, we propose EU-BERT, an Efficient Unified named entity recognition framework via multi-exit BERT, to accelerate BERT inference on NER task. To handle nested and discontinuous NER tasks, we adopt W2NER [1], a unified NER framework using table filling technique. EU-BERT proposes a better metric for early exiting and uses contrastive learning to enhance its ability. Experiments on 9 benchmark NER datasets demonstrate that our method can improve the performance of multi-exit BERT on NER task while maintaining its inference speed.
+DO  - 10.1109/cipae60493.2023.00125
+DB  - Scopus
+AN  - 2-s2.0-85182321704
+ER  - 
+
+TY  - CONF
+TI  - An Embarrassingly Easy but Strong Baseline for Nested Named Entity Recognition
+AU  - Yan H.
+PY  - 2023
+T2  - Proceedings of the Annual Meeting of the Association for Computational Linguistics
+AB  - Named entity recognition (NER) is the task to detect and classify entity spans in the text. When entity spans overlap between each other, the task is named as nested NER. Span-based methods have been widely used to tackle nested NER. Most of these methods get a score matrix, where each entry corresponds to a span. However, previous work ignores spatial relations in the score matrix. In this paper, we propose using Convolutional Neural Network (CNN) to model these spatial relations. Despite being simple, experiments in three commonly used nested NER datasets show that our model surpasses several recently proposed methods with the same pre-trained encoders. Further analysis shows that using CNN can help the model find more nested entities. Besides, we find that different papers use different sentence tokenizations for the three nested NER datasets, which will influence the comparison. Thus, we release a pre-processing script to facilitate future comparison.
+DO  - 10.18653/v1/2023.acl-short.123
+SN  - 0736587X
+DB  - Scopus
+AN  - 2-s2.0-85172241708
+ER  - 
+
+TY  - CONF
+TI  - LIPN at WojoodNER shared task: A Span-Based Approach for Flat and Nested Arabic Named Entity Recognition
+AU  - Elkhbir N.
+PY  - 2023
+T2  - Arabicnlp 2023 1st Arabic Natural Language Processing Conference Proceedings
+DB  - Scopus
+AN  - 2-s2.0-85176345595
+ER  - 
+
+TY  - CONF
+TI  - FastNER: Speeding up Inferences for Named Entity Recognition Tasks
+AU  - Zhang Y.
+PY  - 2023
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-3-031-46661-8_13
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85177040083
+ER  - 
+
+TY  - CONF
+TI  - Alex-U 2023 NLP at WojoodNER shared task: AraBINDER (Bi-Encoder for Arabic Named Entity Recognition)
+AU  - Hussein M.
+PY  - 2023
+T2  - Arabicnlp 2023 1st Arabic Natural Language Processing Conference Proceedings
+DB  - Scopus
+AN  - 2-s2.0-85176365211
+ER  - 
+
+TY  - JOUR
+TI  - Exploring Interactive and Contrastive Relations for Nested Named Entity Recognition
+AU  - Zheng, QH
+AU  - Wu, YF
+AU  - Wang, GT
+AU  - Chen, YP
+AU  - Wu, W
+AU  - Zhang, Z
+AU  - Shi, B
+AU  - Dong, B
+PY  - 2023
+T2  - IEEE ACM Transactions on Audio Speech and Language Processing
+AB  - Nested named entities (nested NEs) refer to the situation where one named entity is included or nested within another named entity, which cannot be recognized by the traditional sequence labeling methods. Recently, span-based methods have become the mainstream methods for nested Named Entity Recognition (nested NER). The fundamental concept behind this method is to enumerate nearly all potential spans as entity mentions and subsequently classify them. However, span-based methods independently classify spans without considering the semantic relations among them, which negatively impacts the span representation. To address the issue, we propose a novel deep learning architecture for nested NER that explores interactive and contrastive relations among spans. Specifically, we design a scale transformation mechanism that embeds geometric information into span representations, which enhances the model's ability to encode interactive relations between spans. Additionally, we introduce a supervised contrastive learning loss that pulls apart highly overlapping spans in the embedding space to encode the contrastive relations. Experiments show that our method achieves state-of-the-art or competitive performance on three publicly nested NER datasets, thus validating its effectiveness.
+KW  - Interactive relation
+KW  - contrastive relation
+KW  - nested named entity recognition
+DO  - 10.1109/taslp.2023.3293047
+SN  - 23299290
+DB  - Scopus; WoS
+AN  - 2-s2.0-85164691937
+ER  - 
+
+TY  - CONF
+TI  - Multi-Task Transformer with Relation-Attention and Type-Attention for Named Entity Recognition
+AU  - Mo Y.
+PY  - 2023
+T2  - ICASSP IEEE International Conference on Acoustics Speech and Signal Processing Proceedings
+AB  - Named entity recognition (NER) is an important research problem in natural language processing. There are three types of NER tasks, including flat, nested and discontinuous entity recognition. Most previous sequential labeling models are task-specific, while recent years have witnessed the rising of generative models due to the advantage of unifying all NER tasks into the seq2seq model framework. Although achieving promising performance, our pilot studies demonstrate that existing generative models are ineffective at detecting entity boundaries and estimating entity types. This paper proposes a multi-task Transformer, which incorporates an entity boundary detection task into the named entity recognition task. More concretely, we achieve entity boundary detection by classifying the relations between tokens within the sentence. To improve the accuracy of entity-type mapping during decoding, we adopt an external knowledge base to calculate the prior entity-type distributions and then incorporate the information into the model via the self and cross-attention mechanisms. We perform experiments on an extensive set of NER benchmarks, including two flat, three nested, and three discontinuous NER datasets. Experimental results show that our approach considerably improves the generative NER model’s performance.
+DO  - 10.1109/icassp49357.2023.10094905
+SN  - 15206149
+DB  - Scopus
+AN  - 2-s2.0-85170850441
+ER  - 
+
+TY  - CONF
+TI  - A Benchmark of Nested Named Entity Recognition Approaches in Historical Structured Documents
+AU  - Tual S.
+PY  - 2023
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-031-41682-8_8
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85173583343
+ER  - 
+
+TY  - CONF
+TI  - One vs all Approach for Nested Named Entity Recognition in the French Medical text
+AU  - Kadi H.
+PY  - 2023
+T2  - Proceedings 2023 International Conference on Computational Science and Computational Intelligence Csci 2023
+AB  - Named entity recognition (NER) is a fundamental natural language processing task that focuses on identifying and classifying named entities in text. In the context of medical texts, NER plays a key role in automatically recognizing and categorizing medical entities, including diseases, symptoms, treatments, drugs, and other relevant terminology associated with medical conditions. The 2020 version of the French Text Mining Challenge (DEFT 2020) presented a task related nested NER in french medical narrative texts. DEFT 2020 proposes to extract ten categories of information from the medical domain, from a corpus of French clinical cases. In this work, we explore “One vs all” classification strategy with Bert models to extract and identify medical entities proposed in DEFT 2020. The “One vs all” approach makes it possible to train and optimize one model per class. We trained CamemBERT-base and DrBERT for each of the classes of the DEFT 2020 dataset. The best global model based on CamemBERT evaluated on the DEFT 2020 dataset test obtained 95.25% of F1-score, surpassing the state-of-the-art.
+DO  - 10.1109/csci62032.2023.00299
+DB  - Scopus
+AN  - 2-s2.0-85199987292
+ER  - 
+
+TY  - CONF
+TI  - SECURENET: Advancing Cybersecurity Knowledge Graphs with Multi-Feature Perceptrons and Hierarchical Adversarial W2NER
+AU  - Su Y.
+PY  - 2023
+T2  - 2023 5th International Academic Exchange Conference on Science and Technology Innovation Iaecst 2023
+AB  - To meet the demand for improving the construction and analysis efficiency of knowledge graphs in the field of cybersecurity, this paper introduces an innovative system—SECURENET. SECURENET successfully addresses the issue of a lack of annotated text datasets in the field of cybersecurity and effectively tackles the challenges of flat, overlapping, and discontinuous entity recognition in cybersecurity texts. The SECURENET system consists of three core modules: First, the Multifeature Security Averaged Perceptron (MSAP) module combines two types of multi-feature perceptron technologies to deeply analyze and understand complex features in cybersecurity texts, such as semantic and structural properties, and perform corresponding label annotations. Secondly, the entity extraction module uses the annotated dataset to train the Named Entity Recognition (NER) model. We employ the SecBERT pre-trained model combined with the W2NER framework, a unified NER neural network framework. Furthermore, SECURENET introduces an innovative Multi-Level Adversarial Training (MLAT) strategy to enhance the accuracy and robustness in the entity extraction process. Finally, the relationship extraction module defines a security ontology to extract relationships between entities, thereby forming the VulKG knowledge graph. In experiments, each module of the SECURENET system demonstrated excellent performance.
+DO  - 10.1109/iaecst60924.2023.10503315
+DB  - Scopus
+AN  - 2-s2.0-85192390186
+ER  - 
+
+TY  - CONF
+TI  - Wukong-CMNER: A Large-Scale Chinese Multimodal NER Dataset with Images Modality
+AU  - Bao X.
+PY  - 2023
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-3-031-30675-4_43
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85161706315
+ER  - 
+
+TY  - JOUR
+TI  - Medical Name Entity Recognition Based on Lexical Enhancement and Global Pointer
+AU  - Zhang P.
+PY  - 2023
+T2  - International Journal of Advanced Computer Science and Applications
+AB  - Named entity recognition (NER) in biological sources, also called medical named entity recognition (MNER), attempts to identify and categorize medical terminology in electronic records. Deep neural networks have recently demonstrated substantial effectiveness in MNER. However, Chinese MNER has issues that cannot use lexical information and involve nested entities. To address these problems, we propose a model which can handle both nested and non-nested entities. The model uses a simple lexical enhancement method for merging lexical information into each character's vector representation, and then uses the Global Pointer approach for entity recognition. Furthermore, we retrain a pre-trained model with a Chinese medical corpus to incorporate medical knowledge, resulting in F1 score of 68.13% on the nested dataset CMeEE, 95.56% on the non-nested dataset CCKS2017, 85.89% on CCKS2019, and 92.08% on CCKS2020. These data demonstrate the efficacy of our proposed model.
+DO  - 10.14569/ijacsa.2023.0140369
+SN  - 2158107X
+DB  - Scopus
+AN  - 2-s2.0-85151782490
+ER  - 
+
+TY  - CONF
+TI  - Arabic Fine-Grained Entity Recognition
+AU  - Liqreina H.A.
+PY  - 2023
+T2  - Arabicnlp 2023 1st Arabic Natural Language Processing Conference Proceedings
+DB  - Scopus
+AN  - 2-s2.0-85176317613
+ER  - 
+
+TY  - CONF
+TI  - Research on Unified Cyber Threat Intelligence Entity Recognition Method Based on Multiple Features
+AU  - Chang Y.
+PY  - 2023
+T2  - 2023 4th International Conference on Computers and Artificial Intelligence Technology Cait 2023
+AB  - The frequent occurrence of APT attacks targeting industrial control systems has made the knowledge graph of CTI increasingly crucial for recognizing and analyzing APT attacks. However, the majority of CTI exists in the form of unstructured natural language content, which needs NER techniques to extract the threat entities within it. Nevertheless, NER research for CTI still has the problems of Out-of-Vocabulary (OOV), discontinuous entity recognition and unbalanced data distribution. Therefore, in order to extract the threat entities in CTI more comprehensively and accurately, this paper proposes a unified threat entity recognition model based on multiple features. Firstly, the model enhances the semantic feature by integrating the character feature, the POS feature and the position feature which mitigates the OOV problems. Next, introduces the method of recognizing discontinuous entities based on word-word relation classification into the NER for CTI. Finally, incorporates the Focal Loss algorithm, reducing the impact of non-entity data on the loss function through the weighting factor and the modulating factor. The experimental results on the CTI dataset DNRTI demonstrate that compared with the existing threat entity recognition methods, the F1 value of the present model for recognizing threat entities reaches 89.41%, which is an improvement of 0.48%, and it is able to effectively recognize discontinuous entities.
+DO  - 10.1109/cait59945.2023.10469250
+DB  - Scopus
+AN  - 2-s2.0-85190308905
+ER  - 
+
+TY  - CONF
+TI  - W2KPE: Keyphrase Extraction with Word-Word Relation
+AU  - Cheng W.
+PY  - 2023
+T2  - ICASSP IEEE International Conference on Acoustics Speech and Signal Processing Proceedings
+AB  - This paper describes our submission to ICASSP 2023 MUG Challenge Track 4, Keyphrase Extraction, which aims to extract keyphrases most relevant to the conference theme from conference materials. We model the challenge as a single-class Named Entity Recognition task and developed techniques for better performance on the challenge: For the data preprocessing, we encode the split keyphrases after word segmentation. In addition, we increase the amount of input information that the model can accept at one time by fusing multiple preprocessed sentences into one segment. We replace the loss function with the multi-class focal loss to address the sparseness of keyphrases. Besides, we score each appearance of keyphrases and add an extra output layer to fit the score to rank keyphrases. Exhaustive evaluations are performed to find the best combination of the word segmentation tool, the pre-trained embedding model, and the corresponding hyperparameters. With these proposals, we scored 45.04 on the final test set.
+DO  - 10.1109/icassp49357.2023.10096850
+SN  - 15206149
+DB  - Scopus
+AN  - 2-s2.0-86000371182
+ER  - 
+
+TY  - CONF
+TI  - Leveraging MRC Framework for Research Contribution Patterns Identification in Citation Sentences
+AU  - Zhao Y.
+PY  - 2023
+T2  - Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics
+DO  - 10.1007/978-981-99-8088-8_16
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85180147907
+ER  - 
+
+TY  - JOUR
+TI  - A Unified Model for Chinese Cyber Threat Intelligence Flat Entity and Nested Entity Recognition
+AU  - Yu, JY
+AU  - Lu, YL
+AU  - Zhang, YH
+AU  - Xie, Y
+AU  - Cheng, MJ
+AU  - Yang, GZ
+PY  - 2024
+T2  - Electronics Switzerland
+AB  - In recent years, as cybersecurity threats have become increasingly severe and cyberattacks have occurred frequently, higher requirements have been put forward for cybersecurity protection. Therefore, the Named Entity Recognition (NER) technique, which is the cornerstone of Cyber Threat Intelligence (CTI) analysis, is particularly important. However, most existing NER studies are limited to recognizing single-layer flat entities, ignoring the possible nested entities in CTI. On the other hand, most of the existing studies focus on English CTIs, and the existing models performed poorly in a limited number of Chinese CTI studies. Given the above challenges, we propose in this paper a novel unified model, RBTG, which aims to identify flat and nested entities in Chinese CTI effectively. To overcome the difficult boundary recognition problem and the direction-dependent and distance-dependent properties in Chinese CTI NER, we use Global Pointer as the decoder and TENER as the encoder layer, respectively. Specifically, the Global Pointer layer solves the problem of the insensitivity of general NER methods to entity boundaries by utilizing the relative position information and the multiplicative attention mechanism. The TENER layer adapts to the Chinese CTI NER task by introducing an attention mechanism with direction awareness and distance awareness. Meanwhile, to cope with the complex feature capture of hierarchical structure and dependencies among Chinese CTI nested entities, the TENER layer solves the problem by following the structure of multiple self-attention layers and feed-forward network layers superimposed on each other in the Transformer. In addition, to fill the gap in the Chinese CTI nested entity dataset, we further apply the Large Language Modeling (LLM) technique and domain knowledge to construct a high-quality Chinese CTI nested entity dataset, CDTinee, which consists of six entity types selected from STIX, including nearly 4000 entity types extracted from more than 3000 threatening sentences. In the experimental session, we conduct extensive experiments on multiple datasets, and the results show that the proposed model RBTG outperforms the baseline model in both flat NER and nested NER.
+KW  - named entity recognition
+KW  - cyber threat intelligence
+KW  - Chinese CTI nested entity dataset
+KW  - large language model
+DO  - 10.3390/electronics13214329
+SN  - 2079-9292
+DB  - Scopus; WoS
+AN  - 2-s2.0-85208558502
+ER  - 
+
+TY  - JOUR
+TI  - A Chinese Nested Named Entity Recognition Model for Chicken Disease Based on Multiple Fine-Grained Feature Fusion and Efficient Global Pointer
+AU  - Wang, XJ
+AU  - Peng, C
+AU  - Li, QF
+AU  - Yu, QY
+AU  - Lin, LQ
+AU  - Li, PP
+AU  - Gao, RH
+AU  - Wu, WB
+AU  - Jiang, RX
+AU  - Yu, LG
+AU  - Ding, LY
+AU  - Zhu, L
+PY  - 2024
+T2  - Applied Sciences Switzerland
+AB  - Extracting entities from large volumes of chicken epidemic texts is crucial for knowledge sharing, integration, and application. However, named entity recognition (NER) encounters significant challenges in this domain, particularly due to the prevalence of nested entities and domain-specific named entities, coupled with a scarcity of labeled data. To address these challenges, we compiled a corpus from 50 books on chicken diseases, covering 28 different disease types. Utilizing this corpus, we constructed the CDNER dataset and developed a nested NER model, MFGFF-BiLSTM-EGP. This model integrates the multiple fine-grained feature fusion (MFGFF) module with a BiLSTM neural network and employs an efficient global pointer (EGP) to predict the entity location encoding. In the MFGFF module, we designed three encoders: the character encoder, word encoder, and sentence encoder. This design effectively captured fine-grained features and improved the recognition accuracy of nested entities. Experimental results showed that the model performed robustly, with F1 scores of 91.98%, 73.32%, and 82.54% on the CDNER, CMeEE V2, and CLUENER datasets, respectively, outperforming other commonly used NER models. Specifically, on the CDNER dataset, the model achieved an F1 score of 79.68% for nested entity recognition. This research not only advances the development of a knowledge graph and intelligent question-answering system for chicken diseases, but also provides a viable solution for extracting disease information that can be applied to other livestock species.
+KW  - nested named entity recognition
+KW  - chicken disease
+KW  - multiple fine-grained feature fusion
+KW  - RoBERTa
+KW  - efficient global pointer
+DO  - 10.3390/app14188495
+SN  - 20763417
+DB  - Scopus; WoS
+AN  - 2-s2.0-85205300139
+ER  - 
+
+TY  - JOUR
+TI  - Incorporating Entity Type-Aware and Word–Word Relation-Aware Attention in Generative Named Entity Recognition
+AU  - Mo, Y
+AU  - Li, ZJ
+PY  - 2024
+T2  - Electronics Switzerland
+AB  - Named entity recognition (NER) is a critical subtask in natural language processing. It is particularly valuable to gain a deeper understanding of entity boundaries and entity types when addressing the NER problem. Most previous sequential labeling models are task-specific, while recent years have witnessed the rise of generative models due to the advantage of tackling NER tasks in the encoder–decoder framework. Despite achieving promising performance, our pilot studies demonstrate that existing generative models are ineffective at detecting entity boundaries and estimating entity types. In this paper, a multiple attention framework is proposed which introduces the attention of entity-type embedding and word–word relation into the named entity recognition task. To improve the accuracy of entity-type mapping, we adopt an external knowledge base to calculate the prior entity-type distributions and then incorporate the information input to the model via the encoder’s self-attention. To enhance the contextual information, we take the entity types as part of the input. Our method obtains the other attention from the hidden states of entity types and utilizes it in self- and cross-attention mechanisms in the decoder. We transform the entity boundary information in the sequence into word–word relations and extract the corresponding embedding into the cross-attention mechanism. Through word–word relation information, the method can learn and understand more entity boundary information, thereby improving its entity recognition accuracy. We performed experiments on extensive NER benchmarks, including four flat and two long entity benchmarks. Our approach significantly improves or performs similarly to the best generative NER models. The experimental results demonstrate that our method can substantially enhance the capabilities of generative NER models.
+KW  - named entity recognition
+KW  - attention
+KW  - generative model
+DO  - 10.3390/electronics13071407
+SN  - 20799292
+DB  - Scopus; WoS
+AN  - 2-s2.0-85189948923
+ER  - 
+
+TY  - JOUR
+TI  - PNER: Applying the Pipeline Method to Resolve Nested Issues in Named Entity Recognition
+AU  - Yang, HJ
+AU  - Zhang, QH
+AU  - Kwon, HC
+PY  - 2024
+T2  - Applied Sciences Switzerland
+AB  - Named entity recognition (NER) in natural language processing encompasses three primary types: flat, nested, and discontinuous. While the flat type often garners attention from researchers, nested NER poses a significant challenge. Current approaches to addressing nested NER involve sequence labeling methods with merged label layers, cascaded models, and those rooted in reading comprehension. Among these, sequence labeling with merged label layers stands out for its simplicity and ease of implementation. Yet, highlighted issues persist within this method, prompting our aim to enhance its efficacy. In this study, we propose augmentations to the sequence labeling approach by employing a pipeline model bifurcated into sequence labeling and text classification tasks. Departing from annotating specific entity categories, we amalgamated types into main and sub-categories for a unified treatment. These categories were subsequently embedded as identifiers in the recognition text for the text categorization task. Our choice of resolution involved BERT+BiLSTM+CRF for sequence labeling and the BERT model for text classification. Experiments were conducted across three nested NER datasets: GENIA, CMeEE, and GermEval 2014, featuring annotations varying from four to two levels. Before model training, we conducted separate statistical analyses on nested entities within the medical dataset CMeEE and the everyday life dataset GermEval 2014. Our research unveiled a consistent dominance of a particular entity category within nested entities across both datasets. This observation suggests the potential utility of labeling primary and subsidiary entities for effective category recognition. Model performance was evaluated based on F1 scores, considering correct recognition only when both the complete entity name and category were identified. Results showcased substantial performance enhancement after our proposed modifications compared to the original method. Additionally, our improved model exhibited strong competitiveness against existing models. F1 scores on the GENIA, CMeEE, and GermEval 2014 datasets reached 79.21, 66.71, and 87.81, respectively. Our research highlights that, while preserving the original method’s simplicity and implementation ease, our enhanced model achieves heightened performance and competitive prowess compared to other methodologies.
+KW  - nested entity
+KW  - named entity recognition
+KW  - NER
+KW  - sequence labeling
+KW  - text classification
+KW  - merged label
+KW  - BERT model
+DO  - 10.3390/app14051717
+SN  - 20763417
+DB  - Scopus; WoS
+AN  - 2-s2.0-85190707030
+ER  - 
+
+TY  - CONF
+TI  - Nested Named Entity Recognition using Multilayer BERT-based Model
+AU  - Rehana H.
+PY  - 2024
+T2  - Ceur Workshop Proceedings
+SN  - 16130073
+DB  - Scopus
+AN  - 2-s2.0-85201607294
+ER  - 
+
+TY  - CONF
+TI  - Exploring Nested Named Entity Recognition with Large Language Models: Methods, Challenges, and Insights
+AU  - Kim H.
+PY  - 2024
+T2  - Emnlp 2024 2024 Conference on Empirical Methods in Natural Language Processing Proceedings of the Conference
+AB  - Nested Named Entity Recognition (NER) poses a significant challenge in Natural Language Processing (NLP), demanding sophisticated techniques to identify entities within entities. This research investigates the application of Large Language Models (LLMs) to nested NER, exploring methodologies from prior work and introducing specific reasoning techniques and instructions to improve LLM efficacy. Through experiments conducted on the ACE 2004, ACE 2005, and GENIA datasets, we evaluate the impact of these approaches on nested NER performance. Results indicate that output format critically influences nested NER performance, methodologies from previous works are less effective, and our nested NER-tailored instructions significantly enhance performance. Additionally, we find that label information and descriptions of nested cases are crucial in eliciting the capabilities of LLMs for nested NER, especially in specific domains (i.e., the GENIA dataset). However, these methods still do not outperform BERT-based models, highlighting the ongoing need for innovative approaches in nested NER with LLMs.
+DO  - 10.18653/v1/2024.emnlp-main.492
+DB  - Scopus
+AN  - 2-s2.0-85217818873
+ER  - 
+
+TY  - JOUR
+TI  - PANNER: POS-Aware Nested Named Entity Recognition Through Heterogeneous Graph Neural Network
+AU  - Zhou, L
+AU  - Li, JM
+AU  - Gu, ZQ
+AU  - Qiu, J
+AU  - Gupta, BB
+AU  - Tian, ZH
+PY  - 2024
+T2  - IEEE Transactions on Computational Social Systems
+AB  - Nested named entity recognition (Nested NER) in knowledge graph (KG) aims at obtaining all meaningful entities, including nested entities for sentences in longer text region. Those obtained entities are to facilitate downstream applications, such as relation extraction, entity resolution, and coreference resolution. This task, however, is challenging not only because of the demand to detect the boundary of the entity but also due to the complexity of those hierarchically nested entities. Since a substantial amount of work has been made to Flat NER (or Nested NER), a few of them can explicitly acquire the position of the entity and utilize the grammatical construction of text. In this work, we propose PANNER, a POS-aware Nested NER model, to solve all the above issues. Specifically, we first construct a heterogeneous graph by introducing the part-of-speech (POS) information of the word. Second, we design a dilated random walk (DRW) algorithm based on a grammatical path to sample a fixed size of neighbors for each node. Third, we aggregate the message from different types of neighbors through an attention mechanism. Finally, we use a bidirectional decoding module to recognize and categorize all the flat and nested entities based on the node embedding in a layer-wise manner. Our extensive experiments show the effectiveness of PANNER in both flat and nested NER.
+KW  - Attention mechanism
+KW  - heterogeneous graph
+KW  - knowledge graph (KG)
+KW  - nested named entity recognition (Nested NER)
+DO  - 10.1109/tcss.2022.3159366
+SN  - 2329-924X
+DB  - Scopus; WoS
+AN  - 2-s2.0-85127458702
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging Multi-Level Semantic Understanding in a Unified NER Model
+AU  - Zhao Y.
+PY  - 2024
+T2  - IEEE Access
+AB  - Named Entity Recognition (NER) can be divided into three subtasks: Flat, Nested, and Discontinuous. They are usually handled separately and independently, and most traditional approaches rely on representations in the form of Token and Span, which limits the flexibility of the models. Although Seq2Seq-based models have recently been proposed to handle these three NER tasks in a unified way, they usually focus too much on independent verification of entity spans while ignoring the label dependencies and detailed word-word relations in the modeling process. To this end, we propose the MLSU (Multi-level Semantic Understanding) model for unified NER tasks. The overall architecture leverages an Encoder-Decoder structure that integrates sequence and grid-level semantic blocks, enhancing the model’s ability to process complex text structures effectively. The model combines entity labels attention with pre-trained GloVe embeddings at the sequence level to optimize encoding and enhance context comprehension. Subsequently, the grid-level semantic extraction employs Conditional Layer Normalization(CLN) and Dilated CNNs. This enables MLSU to capture the interaction between text and labels effectively and enhances the ability to process complex text. We conducted experiments on six popular NER datasets and our MLSU model achieved generally good performance at or near the SOTA results, validating its effectiveness and advantages in handling various NER tasks.
+DO  - 10.1109/access.2024.3424653
+SN  - 21693536
+DB  - Scopus
+AN  - 2-s2.0-85198256502
+ER  - 
+
+TY  - JOUR
+TI  - Multi-Task Multi-Attention Transformer for Generative Named Entity Recognition
+AU  - Mo, Y
+AU  - Liu, JH
+AU  - Tang, HY
+AU  - Wang, QF
+AU  - Xu, ZL
+AU  - Wang, JG
+AU  - Quan, XJ
+AU  - Wu, W
+AU  - Li, ZJ
+PY  - 2024
+T2  - IEEE ACM Transactions on Audio Speech and Language Processing
+AB  - Most previous sequential labeling models are task-specific, while recent years have witnessed the rise of generative models due to the advantage of unifying all named entity recognition (NER) tasks into the encoder-decoder framework. Although achieving promising performance, our pilot studies demonstrate that existing generative models are ineffective at detecting entity boundaries and estimating entity types. In this paper, we propose a multi-task Transformer, which incorporates an entity boundary detection task into the named entity recognition task. More concretely, we achieve entity boundary detection by classifying the relations between tokens within the sentence. To improve the accuracy of entity-type mapping during decoding, we adopt an external knowledge base to calculate the prior entity-type distributions and then incorporate the information into the model via the self- and cross-attention mechanisms. We perform experiments on extensive NER benchmarks, including flat, nested, and discontinuous NER datasets involving long entities. It substantially increases nearly$+0.3 \sim +1.5\;{F_1}$scores across a broad spectrum or performs closely to the best generative NER model. Experimental results show that our approach improves the performance of the generative NER model considerably.
+KW  - Named entity recognition
+KW  - transformer
+KW  - attention
+DO  - 10.1109/taslp.2024.3458796
+SN  - 23299290
+DB  - Scopus; WoS
+AN  - 2-s2.0-85204230430
+ER  - 
+
+TY  - CONF
+TI  - A Flat-Span Contrastive Learning Method for Nested Named Entity Recognition
+AU  - Liu Y.
+PY  - 2024
+T2  - Proceedings of 2024 International Conference on Asian Language Processing Ialp 2024
+AB  - Most Named entity recognition (NER) methods can only handle flat entities and ignore nested entities. In Natural language processing (NLP), it is common to contain other entities within entities. Therefore, we propose a Flat-Span contrastive learning (Fla-SpaCL) method for nested NER. This method includes two sub-modules: a flat NER module for outer entities and a candidate span classification module based on contrastive learning. In the flat NER module, we use Star-Transformer and Conditional random field (CRF) to identify the outer entities. In the candidate span classification module, we first generate inner candidate spans based on the identified outer entities. Secondly, to better distinguish entity spans and non-entity spans, we introduce contrastive learning to maximize the similarity between entity spans and use the InfoNEC loss function to handle hard negative samples. Finally, multi-task learning is used to jointly optimize the flat NER module and the candidate span classification module to reduce error propagation and improve model performance. In the experimental analysis, we compared the proposed model with baseline models to verify its effectiveness.
+DO  - 10.1109/ialp63756.2024.10661137
+DB  - Scopus
+AN  - 2-s2.0-85204800729
+ER  - 
+
+TY  - CONF
+TI  - Arabic NER Evaluation: Pre-Trained Models via Contrastive Learning vs. LLM Few-Shot Prompting
+AU  - Elchafei P.
+PY  - 2024
+T2  - Procedia Computer Science
+AB  - Developing Natural Language Processing (NLP) tools for the Arabic language and its dialects is very challenging. Named Entity Recognition (NER) is one of these challenges, which serves as the core component in many NLP systems such as information extraction, question answering, machine translation and knowledge graph building. This paper sheds light on applying diferent approaches for Arabic NER (Flat and Nested) using a large and rich Arabic NER corpus, Wojood dataset, which consists of about 550K tokens annotated with 21 entity types. First, we apply the Wojood base model, AraBERTv2, along with various other Arabic BERT models such as MARBERTv2, CaMelBert, mBert, ..etc. Next, we utilize the Bi-Encoder Contrastive Learning (CL) approach, a framework developed by Microsoft, which maps candidate text spans and entity types into the same vector representation space. The primary challenge in this approach is distinguishing non-entity spans from entity mentions. This approach could achieve F1 score 91.25% for Flat and 91.40% for Nested NER. Additionally, for evaluating the predicted NER, we employ Few-Shot prompting on LLaMA, and GPT-3.5 using refined prompt-based strategy. Our findings reveal that LLaMA outperforms GPT3.5.
+DO  - 10.1016/j.procs.2024.10.196
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-85211217191
+ER  - 
+
+TY  - CONF
+TI  - OWRM: Extracting All Entities and Relations with Only One Word-Word Relation Matrix
+AU  - Wang W.
+PY  - 2024
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-981-97-5669-8_36
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-85201091797
+ER  - 
+
+TY  - CONF
+TI  - SwaGNER: Leveraging Span-aware Grid Transformers for Accurate Nested Named Entity Recognition
+AU  - Lee S.
+PY  - 2025
+T2  - Cikm 2025 Proceedings of the 34th ACM International Conference on Information and Knowledge Management
+AB  - How can we accurately recognize overlapping entity spans in text while effectively capturing global context among spans? Nested Named Entity Recognition (nested NER) becomes challenging in the presence of nested or overlapping entity spans. Traditional span-based methods enumerate all possible spans, resulting in high computational costs and severe label imbalance from excessive negative spans which are non-entities. Additionally, they often fail to fully capture global context among overlapping entities. In this paper, we propose S wa GNER, a novel approach that dynamically selects span candidates via boundary detection, and encodes their interactions using a contextual grid. By filtering out low-confidence spans early, S wa GNER focuses on high-quality candidates, arranging them in a grid to explicitly model global context and span relationships. This integrated boundary detection and span classification approach reduces error propagation and effectively leverages sentence-wide context. Experiments demonstrate that S wa GNER achieves the state-of-the-art performance on both nested NER and flat NER.
+DO  - 10.1145/3746252.3761145
+DB  - Scopus
+AN  - 2-s2.0-105023198685
+ER  - 
+
+TY  - JOUR
+TI  - ADENER: A syntax-augmented grid-tagging model for Adverse Drug Event extraction in social media
+AU  - Fu, WR
+AU  - Li, H
+AU  - Luo, L
+AU  - Lin, HF
+PY  - 2025
+T2  - Journal of Biomedical Informatics
+AB  - OBJECTIVE Adverse Drug Event (ADE) extraction from social media is a critical yet challenging task due to the semantic similarity between adverse effects and therapeutic indications, as well as the prevalence of overlapping and discontinuous mentions often caused by comorbid conditions. This study aims to develop a robust model for accurate ADE extraction from noisy and irregular social media texts. METHODS We propose ADENER, a grid-tagging architecture that models ADE extraction as multi-label word-pair classification. ADENER incorporates two core encoding mechanisms: the convolutional capture layer fuses multi-dimensional textual features, captures long-range word-pair dependencies via dilated convolutions, and enhances interactions through semantic association matrices for social media text irregularities; the syntactic affine layer integrates path-level dependency information to enhance global logic understanding, enabling the model to distinguish between therapeutic symptom entities and ADE entities through syntactic cues. The decoding stage uses four-type relational labels to uniformly decode flat, overlapping, and discontinuous ADE mentions. RESULTS We evaluated ADENER on three widely used ADE extraction datasets: CADEC, CADECv2, SMM4H. The model achieved F1 scores of 74.64%, 77.97%, 61.73% on these datasets, respectively, outperforming all compared baseline models while maintaining competitive computational efficiency. The results demonstrate the effectiveness of our model in addressing the challenges posed by irregular and noisy social media data. CONCLUSION ADENER offers a unified and effective solution for ADE extraction from social media, capable of handling flat, overlapping, and discontinuous entity mentions and correctly distinguishing ADE entities from therapeutic symptom entities. By incorporating convolutional capture layers for semantic word-pair interactions and syntactic affine layers for dependency-based logic understanding, our approach significantly improves extraction accuracy, providing a valuable tool for pharmacovigilance research and real-world drug safety monitoring.
+KW  - Adverse Drug Event extraction
+KW  - Named entity recognition
+KW  - Social media
+KW  - Grid tagging
+KW  - Drug safety
+DO  - 10.1016/j.jbi.2025.104944
+SN  - 15320464
+DB  - Scopus; WoS
+AN  - 2-s2.0-105020848777
+ER  - 
+
+TY  - JOUR
+TI  - MDNER: integrating MRC with diffusion models for enhanced named entity recognition
+AU  - Wang M.
+PY  - 2025
+T2  - Neural Computing and Applications
+DO  - 10.1007/s00521-025-11533-7
+SN  - 09410643
+DB  - Scopus
+AN  - 2-s2.0-105015640652
+ER  - 
+
+TY  - JOUR
+TI  - From BERT to generative AI - Comparing encoder-only vs. large language models in a cohort of lung cancer patients for named entity recognition in unstructured medical reports
+AU  - Arzideh K.
+PY  - 2025
+T2  - Computers in Biology and Medicine
+AB  - BACKGROUND: Extracting clinical entities from unstructured medical documents is critical for improving clinical decision support and documentation workflows. This study examines the performance of various encoder and decoder models trained for Named Entity Recognition (NER) of clinical parameters in pathology and radiology reports, highlighting the applicability of Large Language Models (LLMs) for this task. METHODS: Three NER methods were evaluated: (1) flat NER using transformer-based models, (2) nested NER with a multi-task learning setup, and (3) instruction-based NER utilizing LLMs. A dataset of 2013 pathology reports and 413 radiology reports, annotated by medical students, was used for training and testing. RESULTS: The performance of encoder-based NER models (flat and nested) was superior to that of LLM-based approaches. The best-performing flat NER models achieved F1-scores of 0.87-0.88 on pathology reports and up to 0.78 on radiology reports, while nested NER models performed slightly lower. In contrast, multiple LLMs, despite achieving high precision, yielded significantly lower F1-scores (ranging from 0.18 to 0.30) due to poor recall. A contributing factor appears to be that these LLMs produce fewer but more accurate entities, suggesting they become overly conservative when generating outputs. CONCLUSION: LLMs in their current form are unsuitable for comprehensive entity extraction tasks in clinical domains, particularly when faced with a high number of entity types per document, though instructing them to return more entities in subsequent refinements may improve recall. Additionally, their computational overhead does not provide proportional performance gains. Encoder-based NER models, particularly those pre-trained on biomedical data, remain the preferred choice for extracting information from unstructured medical documents.
+DO  - 10.1016/j.compbiomed.2025.110665
+SN  - 00104825
+DB  - Scopus
+AN  - 2-s2.0-105008504648
+ER  - 
+
+TY  - CONF
+TI  - ACAM: An Adaptive Context-aware Attention Module for Nested Named Entity Recognition
+AU  - Zhang R.
+PY  - 2025
+T2  - Proceedings of 2025 6th International Conference on Computer Information and Big Data Applications Cibda 2025
+AB  - Named Entity Recognition (NER) is a key task in natural language processing. It aims to find entity boundaries and predefined entity types in text. For nested NER tasks, it is difficult to achieve both high accuracy and efficiency. Span-based NER methods are common deep learning approaches. They are effective for handling nested entities, but they face semantic fragmentation issues with long spans. Convolutional Neural Networks (CNN) can capture local context, but their fixed receptive fields and weights limit their ability to handle long-range dependencies. To solve this problem, we propose a new Adaptive Context-aware Attention Module (ACAM). This module adjusts sampling points and uses a multi-head separation strategy to extract local and long-range features from different directions. By focusing on important areas in span matrices, it improves entity representations and reduces semantic loss. We combined the ACAM with a contrastive learning-based NER model and tested it on the ACE 2004 and ACE 2005 datasets. The results show that it performs better than baseline methods, achieving F1 scores of 89.2% and 90.0% respectively. Ablation studies show that both adaptive sampling and multi-head separation strategies help capture complex patterns and improve span features.
+DO  - 10.1145/3746709.3746769
+DB  - Scopus
+AN  - 2-s2.0-105019292124
+ER  - 
+
+TY  - CONF
+TI  - Beyond GPT-NER: ChatGPT as Ensemble Arbitrator for Discontinuous Named Entity Recognition in Health Corpora
+AU  - Chen T.C.
+PY  - 2025
+T2  - Studies in Health Technology and Informatics
+AB  - In medicine and healthcare, NER (Named Entity Recognition) involves identifying clinically relevant entities such as medications, symptoms, and adverse drug events (ADEs). This task is particularly challenging due to discontinuous NER (DNER), fragmented entities that may span multiple sentences. To date, methods to address DNER have not been explored using ensemble learning to the best of our knowledge. The advent of large language models (LLMs) like ChatGPT has demonstrated significant potential across various NLP tasks. However, most studies use ChatGPT as a problem-solving tool, such as the well-known GPT-NER, rather than integrating it into ensemble learning. This paper proposes a novel ensemble method incorporating ChatGPT as an arbitrator to ensemble five state-of-the-art (SOTA) NER models through custom prompt engineering. An experiment conducted over three benchmark medical datasets, CADEC, ShARe13, and ShARe14, indicates that our proposed ChatGPT-coordinate ensemble outperformed SOTA models, achieving F1-score improvements of 1.13%, 0.54%, and 0.67% on the CADEC, ShARe13, and ShARe14 datasets, respectively. Compared to the voting ensemble, our method improved scores by 0.63%, 0.32%, and 0.09%, while achieving average F1-score gains of 7.42%, 0.89%, and 0.54% over GPT-3.5 and GPT-4.
+DO  - 10.3233/shti250949
+SN  - 09269630
+DB  - Scopus
+AN  - 2-s2.0-105013218491
+ER  - 
+
+TY  - JOUR
+TI  - A Nested Named Entity Recognition Model Robust in Few-Shot Learning Environments Using Label Description Information
+AU  - Hwang, H
+AU  - Jung, Y
+AU  - Lee, C
+AU  - Go, W
+PY  - 2025
+T2  - Applied Sciences Switzerland
+AB  - Nested named entity recognition (NER) is a task that identifies hierarchically structured entities, where one entity can contain other entities within its span. This study introduces a nested NER model for few-shot learning environments, addressing the difficulty of building extensive datasets for general named entities. We enhance the Biaffine nested NER model by modifying its output layer to incorporate label semantic information through a novel label description embedding (LDE) approach, improving performance with limited training data. Our method replaces the traditional biaffine classifier with a label attention mechanism that leverages comprehensive natural language descriptions of entity types, encoded using BERT to capture rich semantic relationships between labels and input spans. We conducted comprehensive experiments on four benchmark datasets: GENIA (nested NER), ACE 2004 (nested NER), ACE 2005 (nested NER), and CoNLL 2003 English (flat NER). Performance was evaluated across multiple few-shot scenarios (1-shot, 5-shot, 10-shot, and 20-shot) using F1-measure as the primary metric, with five different random seeds to ensure robust evaluation. We compared our approach against strong baselines including BERT-LSTM-CRF with nested tags, the original Biaffine model, and recent few-shot NER methods (FewNER, FIT, LPNER, SpanNER). Results demonstrate significant improvements across all few-shot scenarios. On GENIA, our LDE model achieves 45.07% F1 in five-shot learning compared to 30.74% for the baseline Biaffine model (46.4% relative improvement). On ACE 2005, we obtain 44.24% vs. 32.38% F1 in five-shot scenarios (36.6% relative improvement). The model shows consistent gains in 10-shot (57.19% vs. 49.50% on ACE 2005) and 20-shot settings (64.50% vs. 58.21% on ACE 2005). Ablation studies confirm that semantic information from label descriptions is the key factor enabling robust few-shot performance. Transfer learning experiments demonstrate the model’s ability to leverage knowledge from related domains. Our findings suggest that incorporating label semantic information can substantially enhance NER models in low-resource settings, opening new possibilities for applying NER in specialized domains or languages with limited annotated data.
+KW  - deep learning
+KW  - natural language processing
+KW  - nested named entity recognition
+KW  - label embedding
+KW  - few-shot learning
+DO  - 10.3390/app15158255
+SN  - 20763417
+DB  - Scopus; WoS
+AN  - 2-s2.0-105013275957
+ER  - 
+
+TY  - JOUR
+TI  - Advancements in few-shot nested Named Entity Recognition: The efficacy of meta-learning convolutional approaches
+AU  - Zhu S.
+PY  - 2025
+T2  - Neurocomputing
+DO  - 10.1016/j.neucom.2025.129893
+SN  - 09252312
+DB  - Scopus
+AN  - 2-s2.0-105000290465
+ER  - 
+
+TY  - JOUR
+TI  - A Flat Tree-based Transformer for Nested Named Entity Recognition
+AU  - Mao, HL
+AU  - Mao, XL
+AU  - Tang, HL
+AU  - Gao, XY
+AU  - Xu, C
+AU  - Huang, HY
+PY  - 2025
+T2  - Knowledge Based Systems
+KW  - Nested Named Entity Recognition
+KW  - Span-based methods
+KW  - Constituency parsing tree
+KW  - Flat Tree-Based Transformer
+DO  - 10.1016/j.knosys.2025.113405
+SN  - 09507051
+DB  - Scopus; WoS
+AN  - 2-s2.0-105003242058
+ER  - 
+
+TY  - JOUR
+TI  - A discontinuous NER model based on token prediction and contrastive learning to enhance span
+AU  - Liu Y.
+PY  - 2025
+T2  - Journal of Supercomputing
+DO  - 10.1007/s11227-025-07442-0
+SN  - 09208542
+DB  - Scopus
+AN  - 2-s2.0-105007134837
+ER  - 
+
+TY  - JOUR
+TI  - A Two-Stage Boundary-Enhanced Contrastive Learning approach for nested named entity recognition
+AU  - Liu, YD
+AU  - Zhang, K
+AU  - Tong, R
+AU  - Cai, CX
+AU  - Chen, DY
+AU  - Wu, XH
+PY  - 2025
+T2  - Expert Systems with Applications
+KW  - Nested named entity recognition
+KW  - Sequence labeling
+KW  - Span classification
+KW  - Contrastive learning
+KW  - Multi-task learning
+DO  - 10.1016/j.eswa.2025.126707
+SN  - 09574174
+DB  - Scopus; WoS
+AN  - 2-s2.0-85216377949
+ER  - 
+
+TY  - JOUR
+TI  - A Discontinuous Entity Recognition Model Based on Global Feature Interaction Mechanism
+AU  - Yu, HL
+AU  - Cui, YC
+AU  - Cao, H
+AU  - Wang, HH
+PY  - 2025
+T2  - Electronics Switzerland
+AB  - So far, discontinuous Named Entity Recognition (NER) has become a focus of attention for many researchers and has spawned numerous methodologies. Among them, the grid tagging model has particularly stood out due to its flexibility and adaptability in discontinuous NER tasks. The core idea of the model is to convert text into a two-dimensional grid format and capture entity segments as well as their relationships within the text by tagging elements in the grid. However, while grid tagging models typically emphasize learning tag embeddings to represent entity segment information and relationships between word pairs within the same contextual space, they often neglect the extraction of global features. We believe that designing two distinct feature generators to capture two different types of information, namely entity segment tag features and relationship tag features, during the learning process, is beneficial for improving the model’s performance. In this work, we propose novel tag feature generators, specifically designing two different generators–a relationship tag feature generator and an entity segment tag feature generator. These generators are designed to assist each other in more effectively generating feature information during the representation learning process. Experimental results demonstrate that our model achieves significant performance improvements on multiple discontinuous NER datasets, exhibiting higher accuracy and efficiency compared to other state-of-the-art (SOTA) methods. Furthermore, we conducted detailed analyses and discussions on the different components of the model, verifying the effectiveness of each component and its contribution to the overall model performance.
+KW  - named entity recognition
+KW  - multi-dimensional recurrent neural network
+KW  - global feature information
+KW  - grid tagging
+DO  - 10.3390/electronics14050967
+SN  - 2079-9292
+DB  - Scopus; WoS
+AN  - 2-s2.0-86000533902
+ER  - 
+
+TY  - CONF
+TI  - Chinese Named Entity Recognition Based on Adversarial Training and Deep Multi-Granularity Dilated Convolutions
+AU  - Ji Q.
+PY  - 2025
+T2  - Csai 2024 Proceedings of 2024 8th International Conference on Computer Science and Artificial Intelligence
+AB  - Named entity recognition (NER) in the military domain is crucial for information extraction and knowledge graph construction. However, military NER faces challenges such as fuzzy entity boundaries and lack of public corpora. These problems make existing NER methods ineffective when dealing with short texts and social media content. To address these challenges, we construct a military news dataset containing 11,892 Chinese military news sentences, with a total of 69,569 named entities annotated. Simultaneously, we propose a Robust Dilated-W²NER (RDWS) model based on adversarial training and deep multi-granularity dilated convolution. The model first uses Bert-base-Chinese to extract character-level features, and then combines the fast gradient method (FGM) for adversarial training. Contextual features are captured by the BiLSTM layer, and these features are further processed using deep multi-granularity dilated convolution layers to better capture complex inter-lexical interactions. Experimental results show that the proposed method performs well on multiple datasets.
+DO  - 10.1145/3709026.3709106
+DB  - Scopus
+AN  - 2-s2.0-85219636492
+ER  - 
+
+TY  - JOUR
+TI  - Global Span Semantic Dependency Awareness and Filtering Network for nested named entity recognition
+AU  - Sun, YL
+AU  - Wang, XY
+AU  - Wu, HS
+AU  - Hu, M
+PY  - 2025
+T2  - Neurocomputing
+KW  - Named entity recognition
+KW  - Span-based methods
+KW  - Semantic dependency
+DO  - 10.1016/j.neucom.2024.129035
+SN  - 09252312
+DB  - Scopus; WoS
+AN  - 2-s2.0-85210742012
+ER  - 
+
+TY  - CONF
+TI  - Domain-Oriented Chinese Named Entity Recognition Based on Enhanced Word-Word Relation Classification
+AU  - Chen Y.
+PY  - 2025
+T2  - Communications in Computer and Information Science
+DO  - 10.1007/978-981-96-5123-8_12
+SN  - 18650929
+DB  - Scopus
+AN  - 2-s2.0-105008368344
+ER  - 
+
+TY  - CONF
+TI  - Nested Named Entity Recognition Method Combining Graph Convolutional Neural Networks
+AU  - Li J.
+PY  - 2025
+T2  - 2025 the 5th International Conference on Information Communication and Software Engineering Icicse 2025
+AB  - Sequence labeling is used method in nested named entity recognition (NER), but when sentences contain multiple nested entities, it often involves cross-span or even long-distance dependencies. Traditional sequence modeling struggles to fully capture such hierarchical structures. To address the limitation, a joint model BERT-BiLSTM-GCN-CRF is proposed. First, BERT is employed to obtain context-aware word vector representations. Subsequently, BiLSTM captures long-distance dependency information in the sequence to enhance the modeling of contextual semantics. Further, GCN is introduced to propagate information on the dependency tree graph structure. Finally, CRF is used to globally decode the label sequence, ensuring the consistency and rationality of the output. Experimental results on public datasets demonstrate that this model achieves high effectiveness and feasibility in nested NER tasks.
+DO  - 10.1109/icicse66971.2025.11430089
+DB  - Scopus
+AN  - 2-s2.0-105037918094
+ER  - 
+
+TY  - CONF
+TI  - Nested Named Entity Recognition in Chinese Electronic Medical Records
+AU  - Yang M.
+PY  - 2025
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-031-90714-2_5
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-105005932156
+ER  - 
+
+TY  - CONF
+TI  - W2RNER: A Multi-Type Named Entity Recognition System Based on Word-Word Relation Classification
+AU  - Xia Z.
+PY  - 2025
+T2  - Proceedings 2025 IEEE International Symposium on Parallel and Distributed Processing with Applications Ispa 2025
+AB  - At present, Named Entity Recognition (NER) can be classified into three main types: flat NER, overlapping NER, and discontinuous NER. Multi-type NER aims to handle all these three types using a single model. Currently, the most efficient methods are span-based models and sequence-to-sequence models. However, these NER techniques may face challenges in achieving high accuracy when dealing with complex entity relationships and accurately defining entity boundaries. Moreover, there is a lack of strong mechanisms to distinguish between similar and dissimilar entity relationships. As a result, models may overly depend on simple features. In this research, we introduce a new approach that combines retrieval augmentation and contrastive learning. We frame the entity recognition task as a process of modeling the relationships between words, which helps to improve the accuracy of our multi-type named entity recognition. We carried out experiments on three well-known benchmark datasets for flat, overlapping, and discontinuous NER. Our model outperformed all existing leading baselines, thus making a contribution to advancing the state of the art performance in multi-type NER.
+DO  - 10.1109/ispa67752.2025.00171
+DB  - Scopus
+AN  - 2-s2.0-105030165464
+ER  - 
+
+TY  - CONF
+TI  - Modeling Word-level Relevance for Chinese Military Named Entity Recognition
+AU  - Qing K.
+PY  - 2025
+T2  - 2025 5th International Conference on Communication Technology and Information Technology Icctit 2025
+AB  - Chinese Military Named Entity Recognition (NER) refers to extracting entities with military significance from military texts, such as geographical locations, weapons and equipment, and military facilities. However, this task faces notable challenges: it suffers from inherent issues of Chinese, which lacks explicit word boundaries and often leads to segmentation errors that impair entity recognition. Meanwhile, military documents bring unique obstacles, including extensive specialized military terminology, as well as entities’ large span differences, frequent multi-level nesting and complex word-level structures. These factors collectively hinder entity feature capture, limiting existing models’ performance in Chinese military scenarios. To address these challenges, this paper proposes a unified network architecture suitable for both flat and nested named entity recognition. Based on the existing Word-Word Relation NER framework, the architecture optimizes the structure between Chinese words, aiming to extract the features and correlations of multi-scale word phrases. Considering that Chinese conveys semantics through words composed of multiple characters, this paper designs a coding mechanism to distinguish the positional relationships between different characters. This mechanism enables the model to focus on the correlations between characters within word phrases, thereby forming better word representations. Meanwhile, addressing the common feature in Chinese military texts where adjacent entities are combined into longer entities, the model is equipped with multi-level convolutional modules. These modules extract features from Neighboring next characters and Tail-Head characters, achieving more effective representation of the extracted features. Following the convolutional layer, this paper employs an MLP predictor enhanced by collaboration with a biaffine predictor for relation classification. The two predictors work concurrently to calculate two separate relation distributions of character pairs, which are then fused to generate the final prediction result. Performance evaluation was conducted on two public and open-source datasets: the Military Equipment Test and Appraisal Competition Dataset from CCKS, and the ND-NER (National Defense) Dataset. Experimental results show that our model outperforms all existing top-performing baselines, thereby advancing the state-of-the-art performance in the task of unified NER.
+DO  - 10.1109/icctit68197.2025.11406688
+DB  - Scopus
+AN  - 2-s2.0-105036183579
+ER  - 
+
+TY  - CONF
+TI  - PENER: A Chinese NER Model based on Pinyin-Enhanced
+AU  - Lin J.
+PY  - 2025
+T2  - Proceedings 2025 IEEE Smart World Congress Swc 2025 2025 IEEE Ubiquitous Intelligence and Computing Autonomous and Trusted Computing Digital Twin Metaverse Scalable Computing and Communications
+AB  - Currently, research on named entity recognition (NER) predominantly concentrates on English texts, while Chinese texts pose greater challenges due to the absence of explicit word boundary markers, such as spaces. Recent approaches to Chinese NER mainly employ grid-tagging-based methods. However, these methods neglect the pinyin characteristics of Chinese characters, which limits the performance of Chinese NER models. To address this limitation, this paper proposes a Chinese NER model based on pinyin-enhanced (PENER), aiming to enrich the semantic features of Chinese characters. Specifically, based on the framework of the grid-tagging-based method, we introduce an adaptive pinyin embedding module to effectively capture pinyin features. Comprehensive experiments on two standard Chinese NER datasets demonstrate that our model outperforms the previous state-of-the-art model, W2NER, achieving F1 scores of 96.69% and 72.80% on the Resume and Weibo datasets, respectively.
+DO  - 10.1109/swc65939.2025.00129
+DB  - Scopus
+AN  - 2-s2.0-105035828066
+ER  - 
+
+TY  - CONF
+TI  - Leveraging deep active learning to annotate the first public dataset for identification of mobility functioning information in clinical text
+AU  - Le T.D.
+PY  - 2025
+T2  - Bhi 2025 IEEE EMBS International Conference on Biomedical and Health Informatics Conference Proceedings
+AB  - Function is increasingly recognized as an important indicator of whole-person health, although it receives little attention in clinical natural language processing research. We introduce the first public annotated dataset specifically on the Mobility domain of the International Classification of Functioning, Disability and Health (ICF), aiming to facilitate automatic extraction and analysis of functioning information from free-text clinical notes. We utilize the National NLP Clinical Challenges (n2c2) research dataset to construct a pool of candidate sentences using keyword expansion. Our active learning approach, using query-by-committee sampling weighted by density representativeness, selects informative sentences for human annotation. We train BERT and CRF models, and use predictions from these models to guide the selection of new sentences for subsequent annotation iterations. Our final dataset consists of 4,265 sentences with a total of 11,784 entities. The inter-annotator agreement (IAA), averaged over all entity types, is 0.72 for exact matching and 0.91 for partial matching. We train and evaluate common BERT models and state-of-the-art Nested NER models. The best F1 scores are 0.83 for Action, 0.69 for Mobility, 0.60 for Assistance, and 0.67 for Quantification. Empirical results demonstrate promising potential of NER models to accurately extract mobility functioning information from clinical text. The public availability of our annotated dataset will facilitate further research to comprehensively capture functioning information in electronic health records (EHRs).
+DO  - 10.1109/bhi67747.2025.11269485
+DB  - Scopus
+AN  - 2-s2.0-105030489334
+ER  - 
+
+TY  - JOUR
+TI  - Generative Models and Sentence Transformers for the Recognition and Normalization of Continuous and Discontinuous Phenotype Mentions: Model Development and Evaluation
+AU  - Alhassan, A
+AU  - Schlegel, V
+AU  - Aloud, M
+AU  - Batista-Navarro, R
+AU  - Nenadic, G
+PY  - 2025
+T2  - Jmir Medical Informatics
+AB  - BACKGROUND: Extracting genetic phenotype mentions from clinical reports and normalizing them to standardized concepts within the human phenotype ontology are essential for consistent interpretation and representation of genetic conditions. This is particularly important in fields such as dysmorphology and plays a key role in advancing personalized health care. However, modern clinical named entity recognition methods face challenges in accurately identifying discontinuous mentions (ie, entity spans that are interrupted by unrelated words), which can be found in these clinical reports. OBJECTIVE: This study aims to develop a system that can accurately extract and normalize genetic phenotypes, specifically from physical examination reports related to dysmorphology assessment. These mentions appear in both continuous and discontinuous lexical forms, with a focus on addressing challenging discontinuous entity spans. METHODS: We introduce DiscHPO, a 2-phase pipeline consisting of a sequence-to-sequence named entity recognition model for span extraction, and an entity normalizer that uses a sentence transformer biencoder for candidate generation and a cross-encoder reranker for selecting the best candidate as the normalized concept. This system was tested as part of our participation in Track 3 of the BioCreative VIII shared task. RESULTS: For overall performance on the test set, the top-performing model for entity normalization achieved an F1-score of 0.723, while the best span extraction model reached an F1-score of 0.665. Both scores surpassed those of 2 baseline models using the same dataset, indicating superior efficacy in handling both continuous and discontinuous spans. On the validation set, we were able to demonstrate our system's ability to recognize these mentions, with the model achieving an F1-score of 0.631 for exact match on discontinuous spans only. CONCLUSIONS: The findings suggest that exact extraction of entity spans may not always be necessary for successful normalization. Partial mention matches can be sufficient as long as they capture the essential concept information, supporting the system's utility in clinical downstream tasks.
+KW  - named entity recognition
+KW  - discontinuous NER
+KW  - human phenotype ontology
+KW  - named entity normalization
+KW  - LLM
+KW  - sentencetransformers
+KW  - clinical information extraction
+DO  - 10.2196/68558
+SN  - 22919694
+DB  - Scopus; WoS
+AN  - 2-s2.0-105028618655
+ER  - 
+
+TY  - JOUR
+TI  - SpanDiff: Relation-aware span diffusion for nested named entity recognition
+AU  - Fu, M
+AU  - Yin, QX
+AU  - Chen, KE
+AU  - Zhou, SC
+PY  - 2026
+T2  - Information Sciences
+KW  - Nested named entity recognition
+KW  - Relation-aware
+KW  - Span diffusion
+KW  - Self-conditioning mechanism
+DO  - 10.1016/j.ins.2026.123928
+SN  - 00200255
+DB  - Scopus; WoS
+AN  - 2-s2.0-105045565863
+ER  - 
+
+TY  - JOUR
+TI  - A Refined Span Classification Model for Recognizing Nested Named Entity in Marine Meteorological Disaster Texts
+AU  - Ni, WJ
+AU  - Wang, WJ
+AU  - Xie, NF
+AU  - Liu, T
+AU  - Zeng, QT
+AU  - Liu, C
+PY  - 2026
+T2  - ISPRS International Journal of Geo Information
+AB  - Named entity recognition (NER) in marine meteorological disaster texts is essential for automated information extraction and disaster management. However, disaster-chain descriptions often contain nested entities that are difficult for conventional flat NER models to represent. This paper proposes PRSpan, a position-role-aware span classification model for nested NER. PRSpan incorporates Rotary Position Embedding (RoPE)-enhanced attention for relative position-aware boundary modeling and uses Conditional Layer Normalization (CLN) to generate role-specific Head, Mid, and Tail token features. A Positional Role Pooling strategy further aggregates these features into span representations to preserve boundary cues and internal semantic coherence. To support evaluation, we construct MMD-NER, a domain-specific dataset containing 1899 sentences, 17,017 entities in 11 categories, and 2978 nested entity pairs through a four-step LLM-assisted pipeline. Experimental results show that PRSpan achieves Micro-F1 and Macro-F1 scores of 94.58% and 93.47%, outperforming the strongest baseline by 3.61 and 3.93 percentage points, respectively. Additional analyses verify the effectiveness of RoPE-enhanced attention, role-specific feature generation, and Positional Role Pooling. Cross-domain transfer and LLM prompting comparisons further demonstrate the practical value of PRSpan for nested entity extraction in low-resource Earth science domains.
+KW  - nested named entity recognition
+KW  - marine meteorological disasters
+KW  - Natural Language Processing
+KW  - deep learning
+DO  - 10.3390/ijgi15060258
+SN  - 22209964
+DB  - Scopus; WoS
+AN  - 2-s2.0-105042717126
+ER  - 
+
+TY  - CONF
+TI  - MLKA-NER: A large kernel convolution paradigm for span-based nested entity recognition
+AU  - Zhang S.
+PY  - 2026
+T2  - Proceedings of SPIE the International Society for Optical Engineering
+AB  - Nested Named Entity Recognition (NER) aims to identify and classify entity spans that may overlap or contain other entities. Previous span-based methods solve the overlap issue but often struggle with global context integration. Traditional Convolutional Neural Networks (CNNs) suffer from limited receptive fields, while Transformer-based models incur high computational costs. To address these limitations, this paper proposes an enhanced network architecture incorporating a Multi-scale Large Kernel Attention (MLKA) mechanism. Unlike methods that stack small kernels, MLKA utilizes parallel branches with varying large kernel sizes to efficiently capture long-range dependencies and integrate global context into span representations. This design maintains the inductive bias of CNNs while approaching the global modeling capability of Transformers. Experimental results on three benchmark datasets—ACE04, ACE05, and GENIA—demonstrate that the proposed method achieves superior performance compared to mainstream baselines. The study validates the effectiveness of large kernel attention in Nested NER, providing a highefficiency paradigm for modeling complex entity dependencies.
+DO  - 10.1117/12.3111455
+SN  - 0277786X
+DB  - Scopus
+AN  - 2-s2.0-105039442073
+ER  - 
+
+TY  - JOUR
+TI  - CNER-Omni: A unified dynamic modality learning framework for Chinese named entity recognition across text and speech
+AU  - Ning J.
+PY  - 2026
+T2  - Neural Networks
+AB  - With the proliferation of multimodal data in real-world applications, Chinese Named Entity Recognition (CNER) has extended beyond textual inputs to incorporate speech and speech-text multimodal scenarios. However, existing methods often treat text-based, speech-based, and multimodal NER as independent tasks, leading to redundant architectures and limited cross-modal generalization. In this paper, we propose CNER-Omni, a unified framework for Integrated Multimodal Named Entity Recognition (IMNER) that consolidates the three subtasks into a single model. To this end, we design a unified input representation schema and introduce IMAGE, an Integrated Multimodal Generation framework that formulates NER as an entity-aware sequence generation task. IMAGE leverages pseudo-modal inputs, where one modality is synthetically generated to complement the other, enabling effective cross-modal representation learning. In addition, a modality-composition-aware mixture-of-experts (MoE) module is introduced to dynamically adapt the model to various input configurations. Extensive experiments on AISHELL-NER, CNERTA, and MSRA benchmarks demonstrate that IMAGE achieves state-of-the-art performance across all three modalities while significantly reducing model complexity. Notably, our approach excels in both flat and nested NER settings and exhibits strong robustness in low-resource and cross-modal scenarios. Code is publicly available at: https://github.com/NingJinzhong/IMAGE4IMNER.
+DO  - 10.1016/j.neunet.2025.108410
+SN  - 08936080
+DB  - Scopus
+AN  - 2-s2.0-105024492267
+ER  - 
+
+TY  - JOUR
+TI  - KDC-NER: A knowledge-guided data augmentation and large model fine-tuning framework for nested named entity recognition in traditional Chinese medicine electronic medical records
+AU  - Wu, J
+AU  - Luo, MH
+AU  - Ye, Q
+AU  - Deng, Y
+PY  - 2026
+T2  - Applied Intelligence
+KW  - Traditional chinese medicine
+KW  - Electronic medical record
+KW  - Nested named entity recognition
+KW  - Data augmentation
+KW  - Large language model
+DO  - 10.1007/s10489-026-07095-3
+SN  - 0924669X
+DB  - Scopus; WoS
+AN  - 2-s2.0-105033852839
+ER  - 
+
+TY  - JOUR
+TI  - Optimizing boundary dynamics for nested named entity recognition via semantic refinement and trimming
+AU  - Gan Y.
+PY  - 2026
+T2  - Neural Networks
+AB  - Nested Named Entity Recognition (Nested NER) addresses the complex task of identifying and classifying entity spans embedded within other entities in textual data. Despite advances, existing span-based methods primarily rely on exhaustive span enumeration without adequately accounting for subtle semantic differences at entity boundaries, leading to boundary ambiguity and inaccurate entity delineation. This limitation significantly affects the precision of nested entity detection, particularly in densely nested contexts. To overcome these challenges, we propose a novel approach named Semantic Refinement and Trimming (SRT). Specifically, SRT employs a biaffine attention mechanism to construct detailed semantic representations for candidate spans, which are subsequently refined through a Boundary-aware Semantic Refinement Module (BSRM). This module leverages a learnable convolutional kernel to explicitly capture fine-grained semantic differences between overlapping spans, addressing boundary ambiguity at the semantic level. Moreover, we introduce a Boundary Trimming Module (BTM), which effectively reduces irrelevant span noise through a dual-pathway architecture, simultaneously facilitating top-down semantic refinement and bottom-up semantic restoration. Extensive experiments conducted on established nested (ACE04, ACE05, GENIA) and flat (CoNLL03) NER benchmarks demonstrate that our proposed SRT method achieves state-of-the-art performance.
+DO  - 10.1016/j.neunet.2025.108218
+SN  - 08936080
+DB  - Scopus
+AN  - 2-s2.0-105022222332
+ER  - 
+
+TY  - JOUR
+TI  - Entity recognition of ancient Chinese books based on semantic association and internal structural features among words
+AU  - Yang, MH
+AU  - Wang, YL
+AU  - Xia, T
+PY  - 2026
+T2  - Electronic Library
+AB  - Purpose The purpose of this paper is to address challenges in named entity recognition (NER) for ancient Chinese texts—such as semantic complexity, ambiguous entity boundaries and syntactic divergence from modern simplified Chinese characters—by proposing GARNET. This robust framework enhances NER accuracy, thereby advancing structured knowledge extraction and digital humanities research. Design/methodology/approach This study integrates a domain-specific pre-trained model (GujiRoBERTa), word-pair relation modelling (W2NER), sliding-window data augmentation and ensemble learning into a new framework GARNET. The W2NER layer uses dilated convolutions and biaffine transformations to model intra-entity structural and semantic relationships. Experiments are conducted on three datasets: Records of the Grand Historian, Twenty-Four Histories and traditional Chinese medicine classics, with fivefold cross-validation, sliding-window data augmentation and ensemble strategies for performance evaluation. Findings GARNET achieves state-of-the-art F1 scores of 85.04% (Records of the Grand Historian), 90.28% (Twenty-Four Histories) and 84.49% (traditional Chinese medicine classics), yielding an overall improvement of 6.18% over the baseline model. Model comparison experiments confirm the contributions of core components: W2NER improves boundary detection with an average F1 gain of 5.73%, while the ensemble strategy reduces prediction bias and stabilizes performance. Furthermore, ablation studies demonstrate the effectiveness of our proposed sliding window data augmentation mechanism for identifying low-resource and low-frequency entities to improve overall recognition performance, achieving an F1 improvement of 3.27%. Originality/value This study pioneers the application of W2NER to NER in ancient Chinese texts, addressing boundary ambiguities through structural analysis. The sliding-window data augmentation mechanism is particularly effective for identifying low-resource and low-frequency entities. The ensemble strategy not only proves effective within the source domain but also successfully transfers its advantages to unseen data. The proposed framework provides a novel solution for extracting structured knowledge from ancient Chinese texts, with implications for historical research and cultural heritage digitization.
+KW  - Ancient Chinese texts
+KW  - Named entity recognition
+KW  - Word-pair relation modelling
+KW  - Ensemble learning
+KW  - Data augmentation
+KW  - GujiRoBERTa
+KW  - Digital humanities
+DO  - 10.1108/el-05-2025-0164
+SN  - 02640473
+DB  - Scopus; WoS
+AN  - 2-s2.0-105028958607
+ER  - 
+
+TY  - JOUR
+TI  - Noise-aware boundary refinement for nested named entity recognition with selective self-attention
+AU  - Ouyang J.
+PY  - 2026
+T2  - Neurocomputing
+DO  - 10.1016/j.neucom.2025.132306
+SN  - 09252312
+DB  - Scopus
+AN  - 2-s2.0-105024235267
+ER  - 
+
+TY  - JOUR
+TI  - Global-Attn-GateNER: unified entity recognition based on global attention and dynamic gated fusion
+AU  - Yang, JH
+AU  - Xiao, FF
+PY  - 2026
+T2  - Peerj Computer Science
+AB  - Unified modeling poses significant challenges for named entity recognition (NER), where effectively modeling contextual semantics and achieving efficient feature fusion remain critical challenges. The Word-Word Relation Classification for Named Entity Recognition (W 2 NER) framework, based on word-word relationship classification, offers a unified NER solution through two-dimensional word-grid modeling. However, it still faces limitations in modeling long-range dependencies and achieving flexible feature interactions. To address these limitations, this article proposes a three-stage enhancement strategy: (1) a global self-attention mechanism to enhance contextual modeling and boundary semantic representation; (2) a dropout reorganization strategy to mitigate over-regularization during prediction; (3) a dynamic gated fusion network to achieve adaptive aggregation of structured features and contextual representations at the word-pair granularity. Experiments on eight benchmark datasets covering Chinese and English flat, nested, and discontinuous NER tasks show that the proposed model achieves competitive overall performance and yields consistent gains over the reproduced W 2 NER baseline on multiple benchmarks. Further analyses indicate that the model is more effective for longer entities while introducing only mild additional inference overhead.
+KW  - Word-word relationships
+KW  - Dynamic gated fusion
+KW  - Word-pair granularity
+KW  - Unified joint
+DO  - 10.7717/peerj-cs.4046
+SN  - 23765992
+DB  - Scopus; WoS
+AN  - 2-s2.0-105046260799
+ER  - 
+
+TY  - CONF
+TI  - Nested Named Entity Recognition in Plasma Physics Research Articles
+AU  - Haris M.
+PY  - 2026
+T2  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-032-21300-6_2
+SN  - 03029743
+DB  - Scopus
+AN  - 2-s2.0-105035368511
+ER  - 
+
+TY  - JOUR
+TI  - A NER method based on location-aware multi-feature fusion
+AU  - Zhou W.
+PY  - 2026
+T2  - Journal of Ambient Intelligence and Humanized Computing
+AB  - Named Entity Recognition (NER) is a fundamental and critical task in natural language processing, which mainly includes entity boundary recognition and entity classification. Previous studies of NER have made a lot of achievements, but most of them ignore the important feature of location information, and the extraction of text span feature is not enough. For the above shortcomings, we propose a location-aware multi-feature fusion entity recognition method, which enhances the sensitivity of the model to the span length and span by explicitly adding rotation position coding. Then the feature extraction and fusion of span are carried out by conditional layer normalization (CLN) fusion dilated convolution and multiplicative attention respectively, which strengthens the richness of span features. Thanks to the inclusion of the above methods, our model outperforms several SOTA baseline models on several widely used public datasets. Our model is also applicable to both flat NER and nested NER.
+DO  - 10.1007/s12652-025-05018-7
+SN  - 18685137
+DB  - Scopus
+AN  - 2-s2.0-105023850632
+ER  - 
+
+TY  - CONF
+TI  - AdabNer: Arabic Digital Archive Books with Nested Entity Recognition
+AU  - Mourad A.
+PY  - 2026
+T2  - Proceedings of the Annual Meeting of the Association for Computational Linguistics
+AB  - Most studies on Arabic Named Entity Recognition (NER) have focused on news texts and social media posts, while the large and rich corpus of literary Arabic books has been underrepresented. We introduce AdabNER, the first large-scale nested NER dataset for Modern Standard Arabic (MSA) literary texts, comprising the first 6,000 words annotated from each of 138 books spanning ten literary genres, including history, biography, literary criticism, and travel literature, and covering works from the 1880s to the 2020s. The corpus comprises about 876K tokens, manually annotated using a nested 21 entity tag annotation scheme, yielding 78,530 entity mentions, 18.96% of which are nested. We fine-tuned five pre-trained Arabic BERT encoders in two settings: stratified and leave-book-out, achieving F1 scores of 0.86 and 0.83 with AraBERTv2, respectively. We also evaluated five large language models through few-shot in-context learning, including open-source models and the closed-source Gemini 3 Pro, with Gemini 3 Pro achieving the highest LLM F1 score of 0.59. Supervised results degraded under out-of-domain evaluation; however, joint multi-domain training reduced this gap to less than a 1% F1 loss, demonstrating that domain-diverse training data is key to robust Arabic NER, though broader validation beyond the experiments reported is needed. AdabNER and its annotation guidelines are publicly available at https://doi.org/10.5281/zenodo.19468385.
+DO  - 10.18653/v1/2026.acl-long.1541
+SN  - 0736587X
+DB  - Scopus
+AN  - 2-s2.0-105053652787
+ER  - 
+
+TY  - JOUR
+TI  - Demonstration-Based and Attention-Enhanced Grid-Tagging Network for Mention Recognition
+AU  - Jia, HT
+AU  - Huang, J
+AU  - Zhao, K
+AU  - Mao, YS
+AU  - Zhou, HL
+AU  - Ren, L
+AU  - Jia, YM
+AU  - Xu, WB
+PY  - 2024
+T2  - ELECTRONICS
+AB  - Concepts empower cognitive intelligence. Extracting flat, nested, and discontinuous name entities and concept mentions from natural language texts is significant for downstream tasks such as concept knowledge graphs. Among the algorithms that uniformly detect these types of name entities and concepts, Li et al. proposed a novel architecture by modeling the unified mention recognition as the classification of word–word relations, named W2NER, achieved state-of-the-art (SOTA) results in 2022. However, there is still room for improvement. This paper presents three improvements based on W2NER. We enhanced the grid-tagging network by demonstration learning and tag attention feature extraction, so our modified model is named DTaE. Firstly, addressing the issue of insufficient semantic information in short texts and the lack of annotated data, and inspired by the demonstration learning from GPT-3, a demonstration is searched during the training phase according to a certain strategy to enhance the input features and improve the model’s ability for few-shot learning. Secondly, to tackle the problem of W2NER’s subpar recognition accuracy problem for discontinuous entities and concepts, a multi-head attention mechanism is employed to capture attention scores for different positions based on grid tagging. Then, the tagging attention features are embedded into the model. Finally, to retain information about the sequence position, rotary position embedding is introduced to ensure robustness. We selected an authoritative Chinese dictionary and adopted a five-person annotation method to annotate multiple types of entities and concepts in the definitions. To validate the effectiveness of our enhanced model, experiments were conducted on the public dataset CADEC and our annotated Chinese dictionary dataset: on the CADEC dataset, with a slight decrease in recall rate, precision is improved by 2.78%, and the comprehensive metric F1 is increased by 0.89%; on the Chinese dictionary dataset, the precision is improved by 2.97%, the recall rate is increased by 2.35%, and the comprehensive metric F1 is improved by 2.66%.
+KW  - discontinuous mention recognition
+KW  - grid tagging
+KW  - demonstration learning
+KW  - tag attention
+KW  - rotary position embedding
+DO  - 10.3390/electronics13020261
+SN  - 2079-9292
+DB  - WoS
+AN  - WOS:001149330100001
+ER  - 
+
+TY  - JOUR
+TI  - GenEn-MNER: Enhancing Nested Chinese NER With Multimodal Fusion and Alignment via Speech-to-Text Generation
+AU  - Ning, JZ
+AU  - Sun, YY
+AU  - Yang, ZH
+AU  - Wang, ZJ
+AU  - Luo, L
+AU  - Lin, HF
+AU  - Zhang, YJ
+PY  - 2025
+T2  - IEEE TRANSACTIONS ON AUDIO SPEECH AND LANGUAGE PROCESSING
+AB  - In recent years, the academic community has increasingly focused on multimodal Chinese Named Entity Recognition (NER) that utilizes speech cues. Existing methods typically rely solely on the NER objective function to guide the alignment and fusion of speech and text, overlooking the inherent alignment within speech-text pairs. Furthermore, these approaches generally employ sequence labeling techniques, which are inadequate for handling nested entities. To address these limitations, we introduce GenEn-MNER, a novel multimodal nested Chinese NER approach that enhances fusion and alignment through speech-to-text generation. This method leverages natural alignment information obtained from the speech-to-text task, using a cross-modal Transformer to integrate and align modalities. Additionally, the table-filling module redefines nested NER by conceptualizing it as the prediction of token pair relationships. Experimental results, as indicated by F1 scores, on CNERTA flat version (80.83% ), CNERTA nest version (80.66% ), and AISHELL-NER (94.52% ) not only confirm the effectiveness of our approach but also demonstrate its superiority to existing state-of-the-art methods.
+KW  - Named entity recognition
+KW  - Decoding
+KW  - Data mining
+KW  - Speech enhancement
+KW  - Labeling
+KW  - Encoding
+KW  - Transformers
+KW  - Speech to text
+KW  - Vocabulary
+KW  - Urban areas
+KW  - Multimodal named entity recognition
+KW  - table-filling methods in NER
+KW  - speech and text data fusion
+DO  - 10.1109/taslpro.2025.3555106
+SN  - 1558-7916
+DB  - WoS
+AN  - WOS:001478165300003
+ER  - 
+
+TY  - JOUR
+TI  - GAVEL-NER: A lightweight multi-view alignment framework for deployment-oriented judicial entity extraction
+AU  - Yuan, Z
+AU  - Zhang, HQ
+AU  - Xie, P
+AU  - You, XD
+AU  - Yang, HX
+PY  - 2027
+T2  - EXPERT SYSTEMS WITH APPLICATIONS
+KW  - Judicial expert systems
+KW  - Named entity recognition
+KW  - Multi-view contrastive learning
+KW  - Lightweight architecture
+KW  - Long-tailed distribution
+DO  - 10.1016/j.eswa.2026.134185
+SN  - 0957-4174
+DB  - WoS
+AN  - WOS:001867487000001
+ER  - 
+
+TY  - JOUR
+TI  - RT-GPNet: a cascaded contextual encoding and rotary position-aware framework for named entity recognition in Chinese emergency texts
+AU  - Wang, NT
+AU  - Tian, YH
+AU  - Cheng, FY
+AU  - Liu, C
+PY  - 2026
+T2  - COMPLEX & INTELLIGENT SYSTEMS
+AB  - Chinese emergency event domain Named Entity Recognition faces key challenges: ambiguous long-entity boundaries, complex nesting, and poor deep contextual modeling. To address these, we propose RT-GPNet, an end-to-end span-based framework. Its core includes a Dual-Stage Contextual Encoder (RoBERTa cascaded with Multi-Layer Custom Transformer Blocks) for task-specific feature refinement, boosting long-range dependency modeling. The critical innovation is the Rotary Position-aware Span Localization Head, integrating Dynamic Frequency Rotary Position Embedding into GlobalPointer—infusing fine-grained relative position awareness to enhance boundary detection precision and enable nested entity extraction. Additionally, a boundary-sensitive learning objective ensures robust convergence with sparse domain data. Extensive experiments demonstrate the framework’s superior performance and robustness: RT-GPNet not only achieves a competitive 78.96% F1-score on the target Chinese emergency corpus, significantly outperforming mainstream baselines, but also demonstrates exceptional cross-domain and cross-lingual universality. Specifically, generalization tests on the ACE2005 English nested NER dataset (F1-score = 87.62%) and the CMeEE Chinese medical dataset (F1-score = 74.39%) verify that the proposed architecture is fundamentally domain-agnostic and language-independent.
+KW  - Nested named entity recognition
+KW  - Emergency event text
+KW  - Span-based model
+KW  - Disaster management
+KW  - Rotary position embedding
+DO  - 10.1007/s40747-026-02399-w
+SN  - 2199-4536
+DB  - WoS
+AN  - WOS:001929740600001
+ER  - 
